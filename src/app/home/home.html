@@ -1,0 +1,104 @@
+<section class="pt-16 pb-20 sm:pt-24 sm:pb-28" aria-labelledby="hero-title">
+  <p class="text-sm font-medium text-zinc-600 dark:text-zinc-400">UX/UI Designer e Design Engineer</p>
+  <h1 id="hero-title" class="mt-3 text-4xl font-semibold tracking-tight text-balance sm:text-6xl">
+    Marcelo Wesley
+  </h1>
+  <p class="mt-6 max-w-2xl text-lg leading-relaxed text-pretty text-zinc-700 sm:text-xl dark:text-zinc-300">
+    Desenho interfaces, testo com quem usa e entrego em código. Na Zapisp, trabalho no CXM, a plataforma de NPS,
+    pesquisas e indicações que provedores de internet usam para reter assinantes.
+  </p>
+  <p class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">Natal/RN</p>
+</section>
+
+<section id="cases" class="scroll-mt-24 border-t border-zinc-200 py-16 dark:border-zinc-800" aria-labelledby="cases-title">
+  <div class="flex items-baseline justify-between gap-4">
+    <h2 id="cases-title" class="text-sm font-semibold tracking-wide text-zinc-900 uppercase dark:text-zinc-100">
+      Cases
+    </h2>
+    <p class="text-sm text-zinc-600 dark:text-zinc-400">Estudos completos em breve</p>
+  </div>
+
+  <ul class="mt-8 divide-y divide-zinc-200 dark:divide-zinc-800" role="list">
+    @for (item of cases; track item.title) {
+      <li class="py-7 first:pt-0">
+        <article>
+          <div class="flex flex-wrap items-start justify-between gap-x-6 gap-y-2">
+            <h3 class="text-xl font-semibold tracking-tight">{{ item.title }}</h3>
+            <span
+              class="shrink-0 rounded-full border border-zinc-300 px-2.5 py-0.5 text-xs font-medium text-zinc-600 dark:border-zinc-700 dark:text-zinc-400"
+            >
+              Em breve
+            </span>
+          </div>
+          <p class="mt-2 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">{{ item.summary }}</p>
+          <ul class="mt-4 flex flex-wrap gap-2" role="list" aria-label="Temas">
+            @for (tag of item.tags; track tag) {
+              <li class="rounded-md bg-zinc-100 px-2 py-1 text-xs text-zinc-700 dark:bg-zinc-900 dark:text-zinc-300">
+                {{ tag }}
+              </li>
+            }
+          </ul>
+        </article>
+      </li>
+    }
+  </ul>
+</section>
+
+<section id="craft" class="scroll-mt-24 border-t border-zinc-200 py-16 dark:border-zinc-800" aria-labelledby="craft-title">
+  <h2 id="craft-title" class="text-sm font-semibold tracking-wide text-zinc-900 uppercase dark:text-zinc-100">
+    Como eu trabalho
+  </h2>
+  <ul class="mt-8 grid gap-8 sm:grid-cols-3" role="list">
+    @for (item of craft; track item.title) {
+      <li>
+        <h3 class="font-semibold">{{ item.title }}</h3>
+        <p class="mt-2 text-sm leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">{{ item.description }}</p>
+      </li>
+    }
+  </ul>
+</section>
+
+<section id="sobre" class="scroll-mt-24 border-t border-zinc-200 py-16 dark:border-zinc-800" aria-labelledby="sobre-title">
+  <h2 id="sobre-title" class="text-sm font-semibold tracking-wide text-zinc-900 uppercase dark:text-zinc-100">Sobre</h2>
+  <div class="mt-8 max-w-2xl space-y-4 leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+    <p>
+      Comecei em 2022 como estagiário de desenvolvimento web na Luby, com Angular e .NET. Depois migrei para UX, e na
+      Zapisp juntei as duas coisas: desenho, valido com teste e escrevo o código da interface.
+    </p>
+    <p>
+      Prefiro decidir com dado na mão. Quando o dado não existe, meu primeiro trabalho costuma ser criar a forma de
+      medir.
+    </p>
+  </div>
+</section>
+
+<section id="contato" class="scroll-mt-24 border-t border-zinc-200 py-16 dark:border-zinc-800" aria-labelledby="contato-title">
+  <h2 id="contato-title" class="text-sm font-semibold tracking-wide text-zinc-900 uppercase dark:text-zinc-100">
+    Contato
+  </h2>
+  <p class="mt-8 max-w-2xl text-lg leading-relaxed text-zinc-700 dark:text-zinc-300">
+    O melhor caminho é o LinkedIn. Posso mostrar os cases com os números completos numa conversa.
+  </p>
+  <ul class="mt-6 flex flex-wrap gap-3" role="list">
+    <li>
+      <a
+        href="https://www.linkedin.com/in/marcelo-wesley/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center rounded-full bg-zinc-900 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-zinc-700 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-300"
+      >
+        LinkedIn
+      </a>
+    </li>
+    <li>
+      <a
+        href="https://github.com/wesleycarraway"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center rounded-full border border-zinc-300 px-4 py-2 text-sm font-medium transition-colors hover:border-zinc-500 dark:border-zinc-700 dark:hover:border-zinc-500"
+      >
+        GitHub
+      </a>
+    </li>
+  </ul>
+</section>
