@@ -19,40 +19,24 @@
   class="scroll-mt-24 border-t border-zinc-200 py-16 dark:border-zinc-800"
   aria-labelledby="cases-title"
 >
-  <div class="flex items-baseline justify-between gap-4">
-    <h2
-      id="cases-title"
-      class="text-sm font-semibold tracking-wide text-zinc-900 uppercase dark:text-zinc-100"
-    >
-      Cases
-    </h2>
-    <p class="text-sm text-zinc-600 dark:text-zinc-400">Mais estudos em breve</p>
-  </div>
+  <h2
+    id="cases-title"
+    class="text-sm font-semibold tracking-wide text-zinc-900 uppercase dark:text-zinc-100"
+  >
+    Cases
+  </h2>
 
   <ul class="mt-8 divide-y divide-zinc-200 dark:divide-zinc-800" role="list">
     @for (item of cases; track item.title) {
       <li class="py-7 first:pt-0">
         <article>
-          <div class="flex flex-wrap items-start justify-between gap-x-6 gap-y-2">
-            <h3 class="text-xl font-semibold tracking-tight">
-              @if (item.link) {
-                <a
-                  [routerLink]="item.link"
-                  class="underline decoration-zinc-300 underline-offset-4 hover:decoration-current dark:decoration-zinc-600"
-                  >{{ item.title }}</a
-                >
-              } @else {
-                {{ item.title }}
-              }
-            </h3>
-            @if (!item.link) {
-              <span
-                class="shrink-0 rounded-full border border-zinc-300 px-2.5 py-0.5 text-xs font-medium text-zinc-600 dark:border-zinc-700 dark:text-zinc-400"
-              >
-                Em breve
-              </span>
-            }
-          </div>
+          <h3 class="text-xl font-semibold tracking-tight">
+            <a
+              [routerLink]="item.link"
+              class="underline decoration-zinc-300 underline-offset-4 hover:decoration-current dark:decoration-zinc-600"
+              >{{ item.title }}</a
+            >
+          </h3>
           <p class="mt-2 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
             {{ item.summary }}
           </p>

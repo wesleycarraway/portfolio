@@ -1,0 +1,38 @@
+import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+
+interface Decision {
+  readonly title: string;
+  readonly description: string;
+}
+
+@Component({
+  selector: 'app-zapisp-bi-case',
+  imports: [RouterLink],
+  templateUrl: './zapisp-bi.html',
+})
+export class ZapispBiCase {
+  protected readonly facts = [
+    { label: 'Meu papel', value: 'UX/UI, protótipo em Angular e análise de adoção' },
+    { label: 'Período', value: 'Agosto a dezembro de 2026' },
+    { label: 'Situação', value: 'Em produção desde outubro de 2026' },
+  ] as const;
+
+  protected readonly decisions: readonly Decision[] = [
+    {
+      title: 'Mostrar juntos, sem dizer que um causou o outro',
+      description:
+        'A tela diz que a nota e a receita subiram no mesmo período, e para aí. Sem ligar cada resposta a um contrato, afirmar causa seria prometer o que o dado não prova.',
+    },
+    {
+      title: 'Uma aba só para o que está piorando',
+      description:
+        'Um mês ruim pode ser só oscilação. O indicador entra na aba "Em risco" quando piora três meses seguidos, e o provedor não precisa procurar o problema entre os cartões.',
+    },
+    {
+      title: 'Palavras do provedor, não siglas',
+      description:
+        'Troquei termos como MRR por "Receita mensal", e cada número explica de onde vem e o que entra na conta.',
+    },
+  ];
+}

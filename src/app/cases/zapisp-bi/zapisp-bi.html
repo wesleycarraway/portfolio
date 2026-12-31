@@ -1,0 +1,138 @@
+<article class="pt-10 pb-20 sm:pt-16">
+  <a
+    routerLink="/"
+    fragment="cases"
+    class="text-sm text-zinc-600 underline-offset-4 hover:text-zinc-900 hover:underline dark:text-zinc-400 dark:hover:text-zinc-100"
+  >
+    Voltar para os cases
+  </a>
+
+  <header class="mt-8">
+    <h1 class="text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
+      Zapisp BI: satisfação e receita na mesma tela
+    </h1>
+    <p class="mt-5 max-w-2xl text-lg leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Desenhei o módulo que junta os números do ERP do provedor com o que os clientes dele respondem
+      nas pesquisas. Depois do lançamento, acompanhei o uso e mudei o caminho até ele.
+    </p>
+    <dl
+      class="mt-8 grid gap-5 border-y border-zinc-200 py-6 text-sm sm:grid-cols-3 dark:border-zinc-800"
+    >
+      @for (fact of facts; track fact.label) {
+        <div>
+          <dt class="text-zinc-600 dark:text-zinc-400">{{ fact.label }}</dt>
+          <dd class="mt-1 font-medium">{{ fact.value }}</dd>
+        </div>
+      }
+    </dl>
+  </header>
+
+  <section class="mt-14" aria-labelledby="o-problema">
+    <h2 id="o-problema" class="text-2xl font-semibold tracking-tight">O problema</h2>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      O provedor já via receita, contratos e cancelamentos no ERP. O que ele não via era esses
+      números ao lado da satisfação dos clientes. Repetir o ERP não ajudaria: o valor estava no
+      cruzamento.
+    </p>
+  </section>
+
+  <section class="mt-14" aria-labelledby="decisoes">
+    <h2 id="decisoes" class="text-2xl font-semibold tracking-tight">O que eu decidi</h2>
+    <ol class="mt-6 space-y-8" role="list">
+      @for (item of decisions; track item.title) {
+        <li class="border-l-2 border-zinc-300 pl-5 dark:border-zinc-700">
+          <h3 class="text-lg font-semibold">{{ item.title }}</h3>
+          <p class="mt-2 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+            {{ item.description }}
+          </p>
+        </li>
+      }
+    </ol>
+    <figure class="mt-10">
+      <a href="/cases/bi-desempenho.webp" target="_blank" rel="noopener">
+        <img
+          src="/cases/bi-desempenho.webp"
+          width="2160"
+          height="1500"
+          loading="lazy"
+          alt="Tela Desempenho: a média do NPS e a receita mensal no mesmo gráfico e, embaixo, a frase que diz quanto cada uma subiu no mesmo período."
+          class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+        />
+      </a>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        A tela Desempenho. Protótipo em Angular, com dados fictícios.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="mt-14" aria-labelledby="como-ficou">
+    <h2 id="como-ficou" class="text-2xl font-semibold tracking-tight">Como ficou</h2>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      São três telas: Financeiro, com os números do ERP; Desempenho, com os cruzamentos; e Mapa por
+      região, para ver onde cada coisa acontece. Fiz o desenho e o protótipo, e dois desenvolvedores
+      do time levaram para produção.
+    </p>
+    <figure class="mt-6">
+      <div class="grid gap-4 sm:grid-cols-2">
+        <a href="/cases/bi-financeiro.webp" target="_blank" rel="noopener">
+          <img
+            src="/cases/bi-financeiro.webp"
+            width="2160"
+            height="1500"
+            loading="lazy"
+            alt="Tela Financeiro: lista de indicadores com as abas Visão geral e Em risco, gráfico da receita mensal e comparação com meses anteriores."
+            class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+          />
+        </a>
+        <a href="/cases/bi-mapa.webp" target="_blank" rel="noopener">
+          <img
+            src="/cases/bi-mapa.webp"
+            width="2160"
+            height="1500"
+            loading="lazy"
+            alt="Tela Mapa por região: mapa do Brasil com dois estados atendidos pintados pela receita e uma tabela com os números de cada estado."
+            class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+          />
+        </a>
+      </div>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        Financeiro e Mapa por região. Protótipo em Angular, com dados fictícios.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="mt-14" aria-labelledby="o-uso">
+    <h2 id="o-uso" class="text-2xl font-semibold tracking-tight">O que o uso mostrou</h2>
+    <div
+      class="mt-3 max-w-2xl space-y-4 leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300"
+    >
+      <p>
+        O BI foi lançado com meta e eventos definidos, e em um mês vimos que a adoção estava abaixo
+        do esperado. Primeiro, a maioria dos provedores não chegava até ele. Depois, quem chegava
+        olhava o número e raramente voltava.
+      </p>
+      <p>
+        A tela mostrava o dado, mas não dizia o que fazer com ele. Por isso redesenhei a entrada: no
+        protótipo da tela inicial, o BI aparece com um problema só e o próximo passo para
+        investigar.
+      </p>
+    </div>
+    <figure class="mt-6">
+      <img
+        src="/cases/bi-widget.webp"
+        width="856"
+        height="710"
+        loading="lazy"
+        alt="Widget da tela inicial: cancelamentos piorando há 5 meses, com um gráfico de linha e o botão Ver se vem de detrator."
+        class="h-auto w-full max-w-md rounded-xl border border-zinc-200 dark:border-zinc-800"
+      />
+      <figcaption class="mt-2 max-w-md text-sm text-zinc-600 dark:text-zinc-400">
+        A nova entrada do BI, com dados fictícios. Ainda não foi testada com provedores.
+      </figcaption>
+    </figure>
+    <p class="mt-6 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      O próximo passo é ouvir quem usou uma vez e não voltou, para saber se faltou motivo ou se o
+      número já bastou.
+    </p>
+  </section>
+</article>

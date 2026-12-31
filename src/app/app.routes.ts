@@ -2,6 +2,7 @@ import { Routes } from '@angular/router';
 import { LandingIndicacaoCase } from './cases/landing-indicacao/landing-indicacao';
 import { PlanoDeTrackingCase } from './cases/plano-de-tracking/plano-de-tracking';
 import { NpsDashboardCase } from './cases/nps-dashboard/nps-dashboard';
+import { ZapispBiCase } from './cases/zapisp-bi/zapisp-bi';
 import { Home } from './home/home';
 
 export const routes: Routes = [
@@ -20,6 +21,11 @@ export const routes: Routes = [
     path: 'cases/plano-de-tracking',
     component: PlanoDeTrackingCase,
     title: 'Um plano de tracking do zero | Marcelo Wesley',
+  },
+  {
+    path: 'cases/zapisp-bi',
+    component: ZapispBiCase,
+    title: 'Zapisp BI: satisfação e receita na mesma tela | Marcelo Wesley',
   },
   { path: '**', redirectTo: '' },
 ];

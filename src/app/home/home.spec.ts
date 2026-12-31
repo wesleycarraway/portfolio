@@ -23,7 +23,7 @@ describe('Home', () => {
     expect(compiled.querySelectorAll('#cases article').length).toBe(4);
   });
 
-  it('should link the finished cases and mark the others as coming soon', () => {
+  it('should link every case', () => {
     const links = Array.from(compiled.querySelectorAll('#cases article a')).map((a) =>
       a.getAttribute('href'),
     );
@@ -31,8 +31,8 @@ describe('Home', () => {
       '/cases/dashboard-nps',
       '/cases/landing-indicacao',
       '/cases/plano-de-tracking',
+      '/cases/zapisp-bi',
     ]);
-    expect(compiled.querySelector('#cases')?.textContent?.match(/Em breve/g)?.length).toBe(1);
   });
 
   it('should have the sections the header links to', () => {

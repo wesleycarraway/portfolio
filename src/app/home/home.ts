@@ -5,7 +5,7 @@ interface CaseStudy {
   readonly title: string;
   readonly summary: string;
   readonly tags: readonly string[];
-  readonly link?: string;
+  readonly link: string;
 }
 
 interface CraftItem {
@@ -42,10 +42,11 @@ export class Home {
       link: '/cases/plano-de-tracking',
     },
     {
-      title: 'Por que o Zapisp BI não decolou',
+      title: 'Zapisp BI: satisfação e receita na mesma tela',
       summary:
-        'Investiguei a adoção abaixo da meta e encontrei o gargalo antes da tela: o provedor não chegava até ela.',
-      tags: ['Adoção', 'Diagnóstico'],
+        'O provedor via os números no ERP, longe da satisfação dos clientes. Desenhei o módulo que junta os dois, acompanhei o uso e mudei o caminho até ele.',
+      tags: ['Dados', 'Protótipo', 'Adoção'],
+      link: '/cases/zapisp-bi',
     },
   ];
 
