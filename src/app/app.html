@@ -1,5 +1,6 @@
 <a
   href="#conteudo"
+  (click)="skipToContent($event, main)"
   class="sr-only rounded-md bg-zinc-900 px-3 py-2 text-sm text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 dark:bg-zinc-100 dark:text-zinc-900"
 >
   Pular para o conteúdo
@@ -7,17 +8,38 @@
 
 <div class="mx-auto max-w-3xl px-6">
   <header class="flex items-center justify-between gap-6 py-6">
-    <a href="/" class="font-semibold tracking-tight">Marcelo Wesley</a>
+    <a routerLink="/" class="font-semibold tracking-tight">Marcelo Wesley</a>
     <nav aria-label="Principal">
       <ul class="flex gap-5 text-sm text-zinc-600 dark:text-zinc-400" role="list">
-        <li><a href="#cases" class="transition-colors hover:text-zinc-900 dark:hover:text-zinc-100">Cases</a></li>
-        <li><a href="#sobre" class="transition-colors hover:text-zinc-900 dark:hover:text-zinc-100">Sobre</a></li>
-        <li><a href="#contato" class="transition-colors hover:text-zinc-900 dark:hover:text-zinc-100">Contato</a></li>
+        <li>
+          <a
+            routerLink="/"
+            fragment="cases"
+            class="transition-colors hover:text-zinc-900 dark:hover:text-zinc-100"
+            >Cases</a
+          >
+        </li>
+        <li>
+          <a
+            routerLink="/"
+            fragment="sobre"
+            class="transition-colors hover:text-zinc-900 dark:hover:text-zinc-100"
+            >Sobre</a
+          >
+        </li>
+        <li>
+          <a
+            routerLink="/"
+            fragment="contato"
+            class="transition-colors hover:text-zinc-900 dark:hover:text-zinc-100"
+            >Contato</a
+          >
+        </li>
       </ul>
     </nav>
   </header>
 
-  <main id="conteudo">
+  <main #main id="conteudo" tabindex="-1" class="outline-none">
     <router-outlet />
   </main>
 

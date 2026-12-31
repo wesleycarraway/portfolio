@@ -1,9 +1,11 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 interface CaseStudy {
   readonly title: string;
   readonly summary: string;
   readonly tags: readonly string[];
+  readonly link?: string;
 }
 
 interface CraftItem {
@@ -13,6 +15,7 @@ interface CraftItem {
 
 @Component({
   selector: 'app-home',
+  imports: [RouterLink],
   templateUrl: './home.html',
 })
 export class Home {
@@ -20,8 +23,9 @@ export class Home {
     {
       title: 'Dashboard de NPS em widgets',
       summary:
-        'Reorganizei o dashboard de NPS do provedor em widgets e testei a leitura com provedores dentro do próprio produto, antes do lançamento.',
+        'A tela antiga mostrava a nota, mas não dizia se ela era boa. Redesenhei em widgets, testei com provedores e mudei o que não funcionou.',
       tags: ['Pesquisa', 'Teste de usabilidade', 'Dados'],
+      link: '/cases/dashboard-nps',
     },
     {
       title: 'Landing page de indicação configurável',

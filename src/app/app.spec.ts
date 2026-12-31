@@ -21,6 +21,6 @@ describe('App', () => {
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelector('header')?.textContent).toContain('Marcelo Wesley');
     const links = Array.from(compiled.querySelectorAll('nav a')).map((a) => a.getAttribute('href'));
-    expect(links).toEqual(['#cases', '#sobre', '#contato']);
+    expect(links).toEqual(['/#cases', '/#sobre', '/#contato']);
   });
 });

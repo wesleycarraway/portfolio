@@ -1,11 +1,12 @@
 import { TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 import { Home } from './home';
 
 describe('Home', () => {
   let compiled: HTMLElement;
 
   beforeEach(async () => {
-    await TestBed.configureTestingModule({ imports: [Home] }).compileComponents();
+    await TestBed.configureTestingModule({ imports: [Home], providers: [provideRouter([])] }).compileComponents();
     const fixture = TestBed.createComponent(Home);
     await fixture.whenStable();
     compiled = fixture.nativeElement as HTMLElement;
@@ -17,6 +18,12 @@ describe('Home', () => {
 
   it('should list the four cases', () => {
     expect(compiled.querySelectorAll('#cases article').length).toBe(4);
+  });
+
+  it('should link the finished case and mark the others as coming soon', () => {
+    const links = Array.from(compiled.querySelectorAll('#cases article a')).map((a) => a.getAttribute('href'));
+    expect(links).toEqual(['/cases/dashboard-nps']);
+    expect(compiled.querySelector('#cases')?.textContent?.match(/Em breve/g)?.length).toBe(3);
   });
 
   it('should have the sections the header links to', () => {
