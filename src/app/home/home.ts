@@ -35,10 +35,11 @@ export class Home {
       link: '/cases/landing-indicacao',
     },
     {
-      title: 'Medir adoção num produto sem PM',
+      title: 'Um plano de tracking do zero',
       summary:
-        'Criei o plano de tracking do produto e cruzei com dados do banco para descobrir em que ponto os provedores param de usar o NPS.',
+        'A Zapisp não tinha como medir adoção nem valor. Criei o plano de tracking do produto, e os dados passaram a orientar o que mudar.',
       tags: ['Tracking', 'Análise', 'Produto'],
+      link: '/cases/plano-de-tracking',
     },
     {
       title: 'Por que o Zapisp BI não decolou',

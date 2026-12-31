@@ -6,7 +6,10 @@ describe('Home', () => {
   let compiled: HTMLElement;
 
   beforeEach(async () => {
-    await TestBed.configureTestingModule({ imports: [Home], providers: [provideRouter([])] }).compileComponents();
+    await TestBed.configureTestingModule({
+      imports: [Home],
+      providers: [provideRouter([])],
+    }).compileComponents();
     const fixture = TestBed.createComponent(Home);
     await fixture.whenStable();
     compiled = fixture.nativeElement as HTMLElement;
@@ -21,9 +24,15 @@ describe('Home', () => {
   });
 
   it('should link the finished cases and mark the others as coming soon', () => {
-    const links = Array.from(compiled.querySelectorAll('#cases article a')).map((a) => a.getAttribute('href'));
-    expect(links).toEqual(['/cases/dashboard-nps', '/cases/landing-indicacao']);
-    expect(compiled.querySelector('#cases')?.textContent?.match(/Em breve/g)?.length).toBe(2);
+    const links = Array.from(compiled.querySelectorAll('#cases article a')).map((a) =>
+      a.getAttribute('href'),
+    );
+    expect(links).toEqual([
+      '/cases/dashboard-nps',
+      '/cases/landing-indicacao',
+      '/cases/plano-de-tracking',
+    ]);
+    expect(compiled.querySelector('#cases')?.textContent?.match(/Em breve/g)?.length).toBe(1);
   });
 
   it('should have the sections the header links to', () => {
