@@ -1,0 +1,121 @@
+<article class="pt-10 pb-20 sm:pt-16">
+  <a
+    routerLink="/"
+    fragment="cases"
+    class="text-sm text-zinc-600 underline-offset-4 hover:text-zinc-900 hover:underline dark:text-zinc-400 dark:hover:text-zinc-100"
+  >
+    Voltar para os cases
+  </a>
+
+  <header class="mt-8">
+    <h1 class="text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
+      Landing page de indicação configurável
+    </h1>
+    <p class="mt-5 max-w-2xl text-lg leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      O cliente do provedor indica um amigo, e o amigo cai em uma página de convite. Redesenhei essa
+      página e criei o editor em que o provedor monta a dele.
+    </p>
+    <dl
+      class="mt-8 grid gap-5 border-y border-zinc-200 py-6 text-sm sm:grid-cols-3 dark:border-zinc-800"
+    >
+      @for (fact of facts; track fact.label) {
+        <div>
+          <dt class="text-zinc-600 dark:text-zinc-400">{{ fact.label }}</dt>
+          <dd class="mt-1 font-medium">{{ fact.value }}</dd>
+        </div>
+      }
+    </dl>
+  </header>
+
+  <section class="mt-14" aria-labelledby="como-era">
+    <h2 id="como-era" class="text-2xl font-semibold tracking-tight">Como era</h2>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      A página tinha uma etapa só e pedia nome e telefone. O time comercial do provedor recebia o
+      contato sem saber qual plano a pessoa queria nem onde seria a instalação, e começava a venda
+      do zero.
+    </p>
+  </section>
+
+  <section class="mt-14" aria-labelledby="decisoes">
+    <h2 id="decisoes" class="text-2xl font-semibold tracking-tight">O que eu decidi</h2>
+    <ol class="mt-6 space-y-8" role="list">
+      @for (item of decisions; track item.title) {
+        <li class="border-l-2 border-zinc-300 pl-5 dark:border-zinc-700">
+          <h3 class="text-lg font-semibold">{{ item.title }}</h3>
+          <p class="mt-2 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+            {{ item.description }}
+          </p>
+        </li>
+      }
+    </ol>
+    <figure class="mt-10">
+      <a href="/cases/indicacao-editor.webp" target="_blank" rel="noopener">
+        <img
+          src="/cases/indicacao-editor.webp"
+          width="974"
+          height="717"
+          loading="lazy"
+          alt="Editor da landing page: à esquerda, os planos 1, 2 e 3 em lista e o botão Adicionar plano; à direita, a prévia no computador e no celular."
+          class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+        />
+      </a>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        O editor do provedor na etapa de planos. Protótipo no Figma, com dados de exemplo.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="mt-14" aria-labelledby="como-ficou">
+    <h2 id="como-ficou" class="text-2xl font-semibold tracking-tight">Como ficou</h2>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Quem foi indicado deixa o contato e, se o provedor quiser, segue por cinco etapas: plano,
+      dados da instalação, pagamento, revisão e finalização. Desenhei o fluxo para computador,
+      tablet e celular.
+    </p>
+    <figure class="mt-6">
+      <div class="grid gap-4 sm:grid-cols-2">
+        <a href="/cases/indicacao-convite.webp" target="_blank" rel="noopener">
+          <img
+            src="/cases/indicacao-convite.webp"
+            width="1088"
+            height="768"
+            loading="lazy"
+            alt="Página de convite com o nome de quem indicou e um formulário com nome e WhatsApp."
+            class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+          />
+        </a>
+        <a href="/cases/indicacao-dados.webp" target="_blank" rel="noopener">
+          <img
+            src="/cases/indicacao-dados.webp"
+            width="1088"
+            height="768"
+            loading="lazy"
+            alt="Etapa de dados, com as cinco etapas no topo e os campos de CEP e endereço da instalação."
+            class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+          />
+        </a>
+      </div>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        O convite e a etapa de dados. Protótipo no Figma, com dados de exemplo.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="mt-14" aria-labelledby="aprendizado">
+    <h2 id="aprendizado" class="text-2xl font-semibold tracking-tight">O que esse projeto mudou</h2>
+    <div
+      class="mt-3 max-w-2xl space-y-4 leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300"
+    >
+      <p>
+        A página foi para o ar sem medição por etapa, então não consigo comparar o antes e o depois
+        do redesign. Foi a maior lição que tirei dele: entregar a tela não basta, é preciso saber se
+        ela funcionou.
+      </p>
+      <p>
+        Depois disso, passamos a usar o OpenPanel para acompanhar as métricas do produto. Criei o
+        plano de tracking e hoje defino o que medir junto com a tela. A própria landing page ganhou
+        um funil, que mostra em que etapa cada visita parou.
+      </p>
+    </div>
+  </section>
+</article>

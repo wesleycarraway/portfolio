@@ -20,10 +20,10 @@ describe('Home', () => {
     expect(compiled.querySelectorAll('#cases article').length).toBe(4);
   });
 
-  it('should link the finished case and mark the others as coming soon', () => {
+  it('should link the finished cases and mark the others as coming soon', () => {
     const links = Array.from(compiled.querySelectorAll('#cases article a')).map((a) => a.getAttribute('href'));
-    expect(links).toEqual(['/cases/dashboard-nps']);
-    expect(compiled.querySelector('#cases')?.textContent?.match(/Em breve/g)?.length).toBe(3);
+    expect(links).toEqual(['/cases/dashboard-nps', '/cases/landing-indicacao']);
+    expect(compiled.querySelector('#cases')?.textContent?.match(/Em breve/g)?.length).toBe(2);
   });
 
   it('should have the sections the header links to', () => {

@@ -32,6 +32,7 @@ export class Home {
       summary:
         'A página do link de indicação coletava só nome e telefone. Redesenhei como um fluxo que o provedor monta, com planos, endereço e pagamento, e prévia ao vivo.',
       tags: ['Fluxo', 'Configurador', 'Responsivo'],
+      link: '/cases/landing-indicacao',
     },
     {
       title: 'Medir adoção num produto sem PM',
