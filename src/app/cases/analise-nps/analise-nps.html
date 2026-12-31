@@ -1,0 +1,385 @@
+<article class="pt-10 pb-20 sm:pt-16">
+  <a
+    routerLink="/"
+    fragment="cases"
+    class="text-sm text-zinc-600 underline-offset-4 hover:text-zinc-900 hover:underline dark:text-zinc-400 dark:hover:text-zinc-100"
+  >
+    Voltar para os cases
+  </a>
+  <header class="mt-8">
+    <p class="text-sm font-medium text-zinc-600 dark:text-zinc-400">Primeiros projetos</p>
+    <h1 class="mt-2 text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
+      Análise e exportação de dados de NPS
+    </h1>
+    <p class="mt-5 max-w-2xl text-lg leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Um desafio de design da Zapisp, feito em cinco dias: uma ferramenta para o provedor de
+      internet analisar e exportar as respostas das pesquisas de NPS.
+    </p>
+    <dl
+      class="mt-8 grid gap-5 border-y border-zinc-200 py-6 text-sm sm:grid-cols-3 dark:border-zinc-800"
+    >
+      @for (fact of facts; track fact.label) {
+        <div>
+          <dt class="text-zinc-600 dark:text-zinc-400">{{ fact.label }}</dt>
+          <dd class="mt-1 font-medium">{{ fact.value }}</dd>
+        </div>
+      }
+    </dl>
+  </header>
+  <section class="mt-16" aria-labelledby="visao-geral">
+    <h2 id="visao-geral" class="text-2xl font-semibold tracking-tight">Visão geral</h2>
+    <figure class="mt-6 max-w-xl">
+      <a href="/cases/faed-capa.webp" target="_blank" rel="noopener"
+        ><img
+          src="/cases/faed-capa.webp"
+          width="552"
+          height="367"
+          loading="lazy"
+          alt="A ferramenta no computador e no celular, com a nota do NPS, a avaliação média e o total de votos."
+          class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+      /></a>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        A versão final, no computador e no celular.
+      </figcaption>
+    </figure>
+    <h3 class="mt-10 text-lg font-semibold">O produto</h3>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Uma plataforma para analisar em detalhe a satisfação dos clientes pelas pesquisas de NPS e,
+      com isso, decidir melhor o que mudar no serviço.
+    </p>
+    <h3 class="mt-10 text-lg font-semibold">O problema</h3>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Quem trabalha em provedores de internet queria uma experiência melhor para analisar os
+      resultados do NPS. Precisava ver os dados por bairro, cidade e outros atributos, e exportar em
+      CSV ou Excel.
+    </p>
+    <h3 class="mt-10 text-lg font-semibold">O objetivo</h3>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Desenvolver um protótipo de interface para a ferramenta de análise e exportação de dados de
+      NPS da Zapisp.
+    </p>
+    <h3 class="mt-10 text-lg font-semibold">O que eu fiz</h3>
+    <ul
+      class="mt-3 max-w-2xl list-disc space-y-1.5 pl-5 leading-relaxed text-zinc-700 dark:text-zinc-300"
+    >
+      <li>Wireframes digitais</li>
+      <li>Protótipos de baixa e de alta fidelidade</li>
+      <li>Estudo de usabilidade</li>
+      <li>Iteração do design depois do teste</li>
+    </ul>
+  </section>
+
+  <section class="mt-16" aria-labelledby="usuario">
+    <h2 id="usuario" class="text-2xl font-semibold tracking-tight">Entendendo o usuário</h2>
+    <h3 class="mt-10 text-lg font-semibold">Persona: Marcos</h3>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Marcos é analista de dados e precisa de uma ferramenta de análise e exportação de NPS simples
+      de usar, porque quer melhorar a experiência dos clientes da empresa onde trabalha.
+    </p>
+    <figure class="mt-5">
+      <a href="/cases/faed-persona.webp" target="_blank" rel="noopener"
+        ><img
+          src="/cases/faed-persona.webp"
+          width="776"
+          height="598"
+          loading="lazy"
+          alt="Persona Marcos Silva, 29 anos, analista de dados em um provedor de internet, com objetivos, frustrações e uma breve história."
+          class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+      /></a>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        A persona do projeto.
+      </figcaption>
+    </figure>
+    <h3 class="mt-10 text-lg font-semibold">Storyboard</h3>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      O cenário que guiou o desenho: como colaborador de um provedor, quero analisar os resultados
+      das minhas pesquisas de NPS por bairro, cidade e outros atributos, e exportar esses dados em
+      CSV ou Excel.
+    </p>
+    <figure class="mt-5">
+      <a href="/cases/faed-storyboard.webp" target="_blank" rel="noopener"
+        ><img
+          src="/cases/faed-storyboard.webp"
+          width="745"
+          height="453"
+          loading="lazy"
+          alt="Storyboard em seis quadros: a empresa contrata a Zapisp, Marcos abre a ferramenta, filtra, analisa e baixa os dados em CSV."
+          class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+      /></a>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        Do contrato com a Zapisp até o download dos dados.
+      </figcaption>
+    </figure>
+    <h3 class="mt-10 text-lg font-semibold">Fluxo do usuário</h3>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Desenhar o fluxo principal me deu um ponto de partida para as decisões de design.
+    </p>
+    <figure class="mt-5">
+      <a href="/cases/faed-fluxo.webp" target="_blank" rel="noopener"
+        ><img
+          src="/cases/faed-fluxo.webp"
+          width="886"
+          height="519"
+          loading="lazy"
+          alt="Fluxo: abrir a ferramenta, tela inicial, seção de pesquisa NPS, filtros, resultados e exportação dos dados."
+          class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+      /></a>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        De abrir a ferramenta a exportar os dados.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="mt-16" aria-labelledby="comeco-do-design">
+    <h2 id="comeco-do-design" class="text-2xl font-semibold tracking-tight">Começando o design</h2>
+    <h3 class="mt-10 text-lg font-semibold">Wireframes</h3>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Desenhei várias versões de cada tela para chegar a uma que resolvesse as dores do usuário.
+      Separei a ferramenta em duas seções, resultados gerais e respostas individuais, e ela funciona
+      no computador e no celular.
+    </p>
+    <figure class="mt-5">
+      <a href="/cases/faed-wireframe-resultados.webp" target="_blank" rel="noopener"
+        ><img
+          src="/cases/faed-wireframe-resultados.webp"
+          width="875"
+          height="666"
+          loading="lazy"
+          alt="Wireframe dos resultados gerais no computador e no celular, com notas sobre as duas seções e a responsividade."
+          class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+      /></a>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        Resultados gerais, no computador e no celular.
+      </figcaption>
+    </figure>
+    <p class="mt-8 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Os filtros e a exportação são os mesmos nas duas seções. A pessoa começa vendo todas as
+      perguntas da pesquisa e pode filtrar uma por uma.
+    </p>
+    <figure class="mt-5">
+      <a href="/cases/faed-wireframe-filtros.webp" target="_blank" rel="noopener"
+        ><img
+          src="/cases/faed-wireframe-filtros.webp"
+          width="902"
+          height="642"
+          loading="lazy"
+          alt="Wireframe das respostas individuais com a janela de filtros aberta no computador e a escolha de perguntas no celular."
+          class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+      /></a>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        Filtros e escolha de perguntas.
+      </figcaption>
+    </figure>
+    <p class="mt-4 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Wireframes no Figma:
+      <a
+        href="https://www.figma.com/file/Udf23iTQPAgoKPnwE1wM1O/Desafio-zapisp?type=design&amp;node-id=1%3A46&amp;mode=design&amp;t=WLgOx1Pw9RqUSu14-1"
+        target="_blank"
+        rel="noopener"
+        class="underline decoration-zinc-300 underline-offset-4 hover:decoration-current dark:decoration-zinc-600"
+        >computador</a
+      >
+      e
+      <a
+        href="https://www.figma.com/file/Udf23iTQPAgoKPnwE1wM1O/Desafio-zapisp?type=design&amp;node-id=87%3A2278&amp;mode=design&amp;t=WLgOx1Pw9RqUSu14-1"
+        target="_blank"
+        rel="noopener"
+        class="underline decoration-zinc-300 underline-offset-4 hover:decoration-current dark:decoration-zinc-600"
+        >celular</a
+      >.
+    </p>
+    <h3 class="mt-10 text-lg font-semibold">Protótipo de baixa fidelidade</h3>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Liguei o fluxo principal, navegar pelos dados, filtrar e exportar, para usar no teste.
+    </p>
+    <figure class="mt-5">
+      <a href="/cases/faed-fluxo-baixa.webp" target="_blank" rel="noopener"
+        ><img
+          src="/cases/faed-fluxo-baixa.webp"
+          width="733"
+          height="617"
+          loading="lazy"
+          alt="Telas do protótipo de baixa fidelidade ligadas por setas, nas versões de celular e computador."
+          class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+      /></a>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        O fluxo no celular e no computador.
+      </figcaption>
+    </figure>
+    <p class="mt-4 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Protótipo no Figma:
+      <a
+        href="https://www.figma.com/proto/Udf23iTQPAgoKPnwE1wM1O/Desafio-zapisp?page-id=1%3A46&amp;type=design&amp;node-id=15-504&amp;viewport=339%2C139%2C0.32&amp;t=5HUrCnsFHDWOZDvL-1&amp;scaling=scale-down&amp;starting-point-node-id=3%3A47&amp;mode=design"
+        target="_blank"
+        rel="noopener"
+        class="underline decoration-zinc-300 underline-offset-4 hover:decoration-current dark:decoration-zinc-600"
+        >computador</a
+      >
+      e
+      <a
+        href="https://www.figma.com/proto/Udf23iTQPAgoKPnwE1wM1O/Desafio-zapisp?page-id=87%3A2278&amp;type=design&amp;node-id=87-2316&amp;viewport=553%2C160%2C0.23&amp;t=BzBxvWnpVVDNjbwv-1&amp;scaling=scale-down&amp;starting-point-node-id=87%3A2316&amp;mode=design"
+        target="_blank"
+        rel="noopener"
+        class="underline decoration-zinc-300 underline-offset-4 hover:decoration-current dark:decoration-zinc-600"
+        >celular</a
+      >.
+    </p>
+  </section>
+
+  <section class="mt-16" aria-labelledby="testes">
+    <h2 id="testes" class="text-2xl font-semibold tracking-tight">O que o teste mostrou</h2>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Fiz um estudo de usabilidade com o protótipo de baixa fidelidade. Ele guiou o caminho dos
+      wireframes até os mockups.
+    </p>
+    <ul
+      class="mt-3 max-w-2xl list-disc space-y-1.5 pl-5 leading-relaxed text-zinc-700 dark:text-zinc-300"
+    >
+      <li>O gesto de arrastar de alguns modais precisava melhorar.</li>
+      <li>Algumas pessoas sentiram falta de um calendário para escolher a data.</li>
+      <li>Alguns textos e elementos estavam pequenos demais.</li>
+      <li>O texto de alguns modais estava grande demais.</li>
+    </ul>
+  </section>
+
+  <section class="mt-16" aria-labelledby="refinando">
+    <h2 id="refinando" class="text-2xl font-semibold tracking-tight">Refinando o design</h2>
+    <h3 class="mt-10 text-lg font-semibold">Mockups</h3>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Depois do teste, acrescentei o calendário, melhorei o gesto e o texto de todos os modais e
+      ajustei as telas para se adaptarem melhor a cada dispositivo.
+    </p>
+    <figure class="mt-5">
+      <a href="/cases/faed-teste.webp" target="_blank" rel="noopener"
+        ><img
+          src="/cases/faed-teste.webp"
+          width="894"
+          height="487"
+          loading="lazy"
+          alt="A ferramenta antes do teste, em wireframe cinza, e depois, com as cores da Zapisp, no computador e no celular."
+          class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+      /></a>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        Antes e depois do teste.
+      </figcaption>
+    </figure>
+    <p class="mt-8 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Refinar os modais deixou o design mais coerente e conciso.
+    </p>
+    <figure class="mt-5">
+      <a href="/cases/faed-modais.webp" target="_blank" rel="noopener"
+        ><img
+          src="/cases/faed-modais.webp"
+          width="759"
+          height="679"
+          loading="lazy"
+          alt="O modal de escolha de perguntas no celular, antes e depois do teste, com o texto menor na versão final."
+          class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+      /></a>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        O modal de perguntas, antes e depois.
+      </figcaption>
+    </figure>
+    <figure class="mt-8">
+      <a href="/cases/faed-telas.webp" target="_blank" rel="noopener"
+        ><img
+          src="/cases/faed-telas.webp"
+          width="1118"
+          height="560"
+          loading="lazy"
+          alt="Quatro telas no celular: nota do NPS, calendário para escolher o período, lista de respostas e filtros por local, plano e valor."
+          class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+      /></a>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        Resultados, período, respostas e filtros, com dados fictícios.
+      </figcaption>
+    </figure>
+    <p class="mt-4 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Mockups no Figma:
+      <a
+        href="https://www.figma.com/file/Udf23iTQPAgoKPnwE1wM1O/Desafio-zapisp?type=design&amp;node-id=51%3A2731&amp;mode=design&amp;t=WLgOx1Pw9RqUSu14-1"
+        target="_blank"
+        rel="noopener"
+        class="underline decoration-zinc-300 underline-offset-4 hover:decoration-current dark:decoration-zinc-600"
+        >computador</a
+      >
+      e
+      <a
+        href="https://www.figma.com/file/Udf23iTQPAgoKPnwE1wM1O/Desafio-zapisp?type=design&amp;node-id=87%3A255&amp;mode=design&amp;t=WLgOx1Pw9RqUSu14-1"
+        target="_blank"
+        rel="noopener"
+        class="underline decoration-zinc-300 underline-offset-4 hover:decoration-current dark:decoration-zinc-600"
+        >celular</a
+      >.
+    </p>
+    <h3 class="mt-10 text-lg font-semibold">Protótipo de alta fidelidade</h3>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      O protótipo final tem fluxos mais limpos e atende ao que o usuário precisava em navegação e
+      leitura.
+    </p>
+    <figure class="mt-5">
+      <a href="/cases/faed-fluxo-alta.webp" target="_blank" rel="noopener"
+        ><img
+          src="/cases/faed-fluxo-alta.webp"
+          width="659"
+          height="555"
+          loading="lazy"
+          alt="Mapa do protótipo de alta fidelidade, com as telas de celular e computador ligadas por setas."
+          class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+      /></a>
+      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        Todas as telas e ligações do protótipo final.
+      </figcaption>
+    </figure>
+    <p class="mt-4 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Protótipo no Figma:
+      <a
+        href="https://www.figma.com/proto/Udf23iTQPAgoKPnwE1wM1O/Desafio-zapisp?page-id=51%3A2731&amp;type=design&amp;node-id=51-4044&amp;viewport=344%2C11%2C0.17&amp;t=6YxATiLfgBKlsEcV-1&amp;scaling=scale-down&amp;starting-point-node-id=51%3A4044&amp;mode=design"
+        target="_blank"
+        rel="noopener"
+        class="underline decoration-zinc-300 underline-offset-4 hover:decoration-current dark:decoration-zinc-600"
+        >computador</a
+      >
+      e
+      <a
+        href="https://www.figma.com/proto/Udf23iTQPAgoKPnwE1wM1O/Desafio-zapisp?page-id=87%3A255&amp;type=design&amp;node-id=87-504&amp;viewport=502%2C277%2C0.26&amp;t=nInQlhy7uUtvqMUv-1&amp;scaling=scale-down&amp;starting-point-node-id=87%3A504&amp;mode=design"
+        target="_blank"
+        rel="noopener"
+        class="underline decoration-zinc-300 underline-offset-4 hover:decoration-current dark:decoration-zinc-600"
+        >celular</a
+      >.
+    </p>
+    <h3 class="mt-10 text-lg font-semibold">Acessibilidade</h3>
+    <ul
+      class="mt-3 max-w-2xl list-disc space-y-1.5 pl-5 leading-relaxed text-zinc-700 dark:text-zinc-300"
+    >
+      <li>Ícones que ajudam na navegação.</li>
+      <li>Cores complementares e com bom contraste.</li>
+    </ul>
+  </section>
+
+  <section class="mt-16" aria-labelledby="aprendi">
+    <h2 id="aprendi" class="text-2xl font-semibold tracking-tight">O que eu aprendi</h2>
+    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Aprendi sobre pesquisas de NPS e a importância delas em Customer Success. O teste de
+      usabilidade e os comentários dos colegas influenciaram cada versão da ferramenta.
+    </p>
+    <blockquote
+      class="mt-5 max-w-2xl border-l-2 border-zinc-300 pl-5 leading-relaxed text-pretty dark:border-zinc-700"
+    >
+      <p>
+        “A navegação simples e a responsividade tornou a ferramenta adaptável e acessível aos
+        usuários.”
+      </p>
+      <footer class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">Comentário de colegas</footer>
+    </blockquote>
+    <p class="mt-6 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Em 2026 voltei ao mesmo problema no produto de verdade, com testes com provedores: é o case da
+      <a
+        routerLink="/cases/dashboard-nps"
+        class="underline decoration-zinc-300 underline-offset-4 hover:decoration-current dark:decoration-zinc-600"
+        >dashboard de NPS em widgets</a
+      >.
+    </p>
+  </section>
+</article>

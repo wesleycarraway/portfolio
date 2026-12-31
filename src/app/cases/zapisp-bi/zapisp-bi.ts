@@ -16,6 +16,7 @@ export class ZapispBiCase {
     { label: 'Meu papel', value: 'UX/UI, protótipo em Angular e análise de adoção' },
     { label: 'Período', value: 'Agosto a dezembro de 2026' },
     { label: 'Situação', value: 'Em produção desde outubro de 2026' },
+    { label: 'Uso de IA', value: 'No dia a dia' },
   ] as const;
 
   protected readonly decisions: readonly Decision[] = [

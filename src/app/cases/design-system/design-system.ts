@@ -16,6 +16,7 @@ export class DesignSystemCase {
     { label: 'Meu papel', value: 'Design, componentes em Angular e documentação' },
     { label: 'Período', value: 'Desde abril de 2026' },
     { label: 'Situação', value: 'Em uso no produto e em evolução' },
+    { label: 'Uso de IA', value: 'No dia a dia' },
   ] as const;
 
   protected readonly decisions: readonly Decision[] = [

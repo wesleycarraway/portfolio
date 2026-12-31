@@ -1,0 +1,41 @@
+<dialog
+  #dialog
+  aria-label="Imagem ampliada"
+  class="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none overflow-hidden bg-zinc-950/90"
+  (close)="image.set(null)"
+>
+  <button
+    type="button"
+    aria-label="Fechar imagem"
+    class="absolute z-10 top-4 right-4 grid size-11 cursor-pointer place-items-center rounded-full bg-white text-zinc-900 transition-colors hover:bg-zinc-200 focus-visible:rounded-full! focus-visible:outline-white!"
+    (click)="close()"
+  >
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      class="size-5"
+      aria-hidden="true"
+    >
+      <path d="M6 6l12 12M18 6L6 18" />
+    </svg>
+  </button>
+  <div
+    class="flex size-full overflow-auto overscroll-contain px-4 pt-18 pb-6"
+    (click)="closeFromBackdrop($event)"
+  >
+    @if (image(); as current) {
+      <img
+        [src]="current.src"
+        [alt]="current.alt"
+        [width]="current.width"
+        [height]="current.height"
+        [style.--fit]="current.fitWidth"
+        [style.--phone]="current.phoneWidth"
+        class="m-auto h-auto w-(--fit) max-w-none shrink-0 rounded-lg bg-white max-sm:w-(--phone)"
+      />
+    }
+  </div>
+</dialog>

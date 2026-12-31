@@ -19,21 +19,32 @@ describe('Home', () => {
     expect(compiled.querySelector('h1')?.textContent).toContain('Marcelo Wesley');
   });
 
-  it('should list the five cases', () => {
-    expect(compiled.querySelectorAll('#cases article').length).toBe(5);
+  it('should separate the recent projects from the first ones', () => {
+    const groups = Array.from(compiled.querySelectorAll('#cases section')).map((section) => [
+      section.querySelector('h3')?.textContent?.trim(),
+      Array.from(section.querySelectorAll('article a')).map((a) => a.getAttribute('href')),
+    ]);
+    expect(groups).toEqual([
+      [
+        'Projetos recentes',
+        [
+          '/cases/dashboard-nps',
+          '/cases/design-system',
+          '/cases/plano-de-tracking',
+          '/cases/zapisp-bi',
+          '/cases/landing-indicacao',
+        ],
+      ],
+      ['Primeiros projetos', ['/cases/arcade-plus', '/cases/analise-nps']],
+    ]);
   });
 
-  it('should link every case', () => {
-    const links = Array.from(compiled.querySelectorAll('#cases article a')).map((a) =>
-      a.getAttribute('href'),
-    );
-    expect(links).toEqual([
-      '/cases/dashboard-nps',
-      '/cases/design-system',
-      '/cases/landing-indicacao',
-      '/cases/plano-de-tracking',
-      '/cases/zapisp-bi',
-    ]);
+  it('should show the drawings, each with a description', () => {
+    const images = Array.from(compiled.querySelectorAll('#desenhos img'));
+    expect(images.length).toBe(5);
+    for (const image of images) {
+      expect(image.getAttribute('alt')).toBeTruthy();
+    }
   });
 
   it('should have the sections the header links to', () => {

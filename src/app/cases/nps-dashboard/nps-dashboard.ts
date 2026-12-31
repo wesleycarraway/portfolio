@@ -17,6 +17,7 @@ export class NpsDashboardCase {
     { label: 'Meu papel', value: 'Pesquisa, UX/UI e protótipo em Angular' },
     { label: 'Período', value: 'Outubro a dezembro de 2026' },
     { label: 'Situação', value: 'Protótipo testado com provedores' },
+    { label: 'Uso de IA', value: 'No dia a dia' },
   ] as const;
 
   protected readonly findings: readonly Finding[] = [

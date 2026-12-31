@@ -26,33 +26,46 @@
     Cases
   </h2>
 
-  <ul class="mt-8 divide-y divide-zinc-200 dark:divide-zinc-800" role="list">
-    @for (item of cases; track item.title) {
-      <li class="py-7 first:pt-0">
-        <article>
-          <h3 class="text-xl font-semibold tracking-tight">
-            <a
-              [routerLink]="item.link"
-              class="underline decoration-zinc-300 underline-offset-4 hover:decoration-current dark:decoration-zinc-600"
-              >{{ item.title }}</a
-            >
-          </h3>
-          <p class="mt-2 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
-            {{ item.summary }}
-          </p>
-          <ul class="mt-4 flex flex-wrap gap-2" role="list" aria-label="Temas">
-            @for (tag of item.tags; track tag) {
-              <li
-                class="rounded-md bg-zinc-100 px-2 py-1 text-xs text-zinc-700 dark:bg-zinc-900 dark:text-zinc-300"
+  @for (group of caseGroups; track group.id) {
+    <section
+      class="mt-8 border-zinc-200 not-first-of-type:mt-14 not-first-of-type:border-t not-first-of-type:pt-10 dark:border-zinc-800"
+      [attr.aria-labelledby]="group.id"
+    >
+      <h3 [id]="group.id" class="text-2xl font-semibold tracking-tight">{{ group.title }}</h3>
+      <p class="mt-2 max-w-2xl leading-relaxed text-pretty text-zinc-600 dark:text-zinc-400">
+        {{ group.description }}
+      </p>
+      <ul class="mt-8 space-y-10" role="list">
+        @for (item of group.cases; track item.title) {
+          <li>
+            <article>
+              <h4 class="text-lg font-semibold tracking-tight">
+                <a
+                  [routerLink]="item.link"
+                  class="underline decoration-zinc-300 underline-offset-4 hover:decoration-current dark:decoration-zinc-600"
+                  >{{ item.title }}</a
+                >
+              </h4>
+              <p
+                class="mt-2 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300"
               >
-                {{ tag }}
-              </li>
-            }
-          </ul>
-        </article>
-      </li>
-    }
-  </ul>
+                {{ item.summary }}
+              </p>
+              <ul class="mt-4 flex flex-wrap gap-2" role="list" aria-label="Temas">
+                @for (tag of item.tags; track tag) {
+                  <li
+                    class="rounded-md bg-zinc-100 px-2 py-1 text-xs text-zinc-700 dark:bg-zinc-900 dark:text-zinc-300"
+                  >
+                    {{ tag }}
+                  </li>
+                }
+              </ul>
+            </article>
+          </li>
+        }
+      </ul>
+    </section>
+  }
 </section>
 
 <section
@@ -102,6 +115,43 @@
       criar a forma de medir.
     </p>
   </div>
+</section>
+
+<section
+  id="desenhos"
+  class="scroll-mt-24 border-t border-zinc-200 py-16 dark:border-zinc-800"
+  aria-labelledby="desenhos-title"
+>
+  <h2
+    id="desenhos-title"
+    class="text-sm font-semibold tracking-wide text-zinc-900 uppercase dark:text-zinc-100"
+  >
+    Desenhos
+  </h2>
+  <p class="mt-8 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+    Desenho desde criança, muito antes de desenhar interfaces.
+  </p>
+  <ul class="mt-8 grid grid-cols-2 items-start gap-4 sm:grid-cols-3" role="list">
+    @for (drawing of drawings; track drawing.src) {
+      <li>
+        <figure>
+          <a [href]="drawing.src" target="_blank" rel="noopener">
+            <img
+              [src]="drawing.src"
+              [width]="drawing.width"
+              [height]="drawing.height"
+              [alt]="drawing.alt"
+              loading="lazy"
+              class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
+            />
+          </a>
+          <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+            {{ drawing.technique }}
+          </figcaption>
+        </figure>
+      </li>
+    }
+  </ul>
 </section>
 
 <section

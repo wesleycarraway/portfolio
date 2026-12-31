@@ -23,3 +23,12 @@ body {
 :focus-visible {
   @apply rounded-sm outline-2 outline-offset-2 outline-zinc-900 dark:outline-zinc-100;
 }
+
+/* Imagens que abrem ampliadas (image-viewer) */
+a[href$='.webp'] {
+  cursor: zoom-in;
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}

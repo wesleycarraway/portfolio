@@ -22,6 +22,7 @@ export class PlanoDeTrackingCase {
     { label: 'Meu papel', value: 'Plano de tracking, padrão de eventos e análise' },
     { label: 'Período', value: 'Agosto a dezembro de 2026' },
     { label: 'Situação', value: 'Em uso no produto' },
+    { label: 'Uso de IA', value: 'No dia a dia' },
   ] as const;
 
   protected readonly decisions: readonly Decision[] = [

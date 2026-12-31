@@ -1,6 +1,8 @@
 import { Routes } from '@angular/router';
 import { LandingIndicacaoCase } from './cases/landing-indicacao/landing-indicacao';
 import { PlanoDeTrackingCase } from './cases/plano-de-tracking/plano-de-tracking';
+import { AnaliseNpsCase } from './cases/analise-nps/analise-nps';
+import { ArcadePlusCase } from './cases/arcade-plus/arcade-plus';
 import { DesignSystemCase } from './cases/design-system/design-system';
 import { NpsDashboardCase } from './cases/nps-dashboard/nps-dashboard';
 import { ZapispBiCase } from './cases/zapisp-bi/zapisp-bi';
@@ -32,6 +34,16 @@ export const routes: Routes = [
     path: 'cases/design-system',
     component: DesignSystemCase,
     title: 'Um design system do zero | Marcelo Wesley',
+  },
+  {
+    path: 'cases/arcade-plus',
+    component: ArcadePlusCase,
+    title: 'Arcade+: um app para escolher jogos no fliperama | Marcelo Wesley',
+  },
+  {
+    path: 'cases/analise-nps',
+    component: AnaliseNpsCase,
+    title: 'Análise e exportação de dados de NPS | Marcelo Wesley',
   },
   { path: '**', redirectTo: '' },
 ];
