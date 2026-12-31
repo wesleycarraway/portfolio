@@ -19,8 +19,8 @@ describe('Home', () => {
     expect(compiled.querySelector('h1')?.textContent).toContain('Marcelo Wesley');
   });
 
-  it('should list the four cases', () => {
-    expect(compiled.querySelectorAll('#cases article').length).toBe(4);
+  it('should list the five cases', () => {
+    expect(compiled.querySelectorAll('#cases article').length).toBe(5);
   });
 
   it('should link every case', () => {
@@ -29,6 +29,7 @@ describe('Home', () => {
     );
     expect(links).toEqual([
       '/cases/dashboard-nps',
+      '/cases/design-system',
       '/cases/landing-indicacao',
       '/cases/plano-de-tracking',
       '/cases/zapisp-bi',

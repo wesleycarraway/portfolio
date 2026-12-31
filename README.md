@@ -1,6 +1,6 @@
 # Portfolio
 
-Portfolio de Marcelo Wesley, UX/UI Designer e Design Engineer.
+Portfolio de Marcelo Wesley, Design Engineer e UX/UI Designer.
 
 ## Stack
 

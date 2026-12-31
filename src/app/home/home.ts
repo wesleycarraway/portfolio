@@ -28,6 +28,13 @@ export class Home {
       link: '/cases/dashboard-nps',
     },
     {
+      title: 'Um design system do zero',
+      summary:
+        'Cada tela do produto tinha o seu botão, a sua aba e a sua tabela. Criei os componentes em código, documentei no Storybook e atualizei o produto com eles.',
+      tags: ['Design system', 'Angular', 'Storybook'],
+      link: '/cases/design-system',
+    },
+    {
       title: 'Landing page de indicação configurável',
       summary:
         'A página do link de indicação coletava só nome e telefone. Redesenhei como um fluxo que o provedor monta, com planos, endereço e pagamento, e prévia ao vivo.',
