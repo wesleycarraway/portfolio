@@ -94,7 +94,7 @@ export class Home {
         {
           title: 'Análise e exportação de dados de NPS',
           summary:
-            'Um desafio de design de cinco dias, e meu primeiro contato com o tema que redesenhei anos depois.',
+            'O desafio do processo seletivo da Zapisp, feito em cinco dias. Anos depois, redesenhei o mesmo tema no produto.',
           tags: ['Desafio', 'Teste de usabilidade', 'Figma'],
           link: '/cases/analise-nps',
         },

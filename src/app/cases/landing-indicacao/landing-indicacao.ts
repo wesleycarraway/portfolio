@@ -14,7 +14,7 @@ interface Decision {
 export class LandingIndicacaoCase {
   protected readonly facts = [
     { label: 'Meu papel', value: 'Pesquisa, UX/UI e protótipo no Figma' },
-    { label: 'Período', value: '2025' },
+    { label: 'Lançamento', value: 'Setembro de 2025' },
     { label: 'Situação', value: 'Em uso pelos provedores' },
   ] as const;
 
