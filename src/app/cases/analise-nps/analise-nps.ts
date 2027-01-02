@@ -8,8 +8,8 @@ import { RouterLink } from '@angular/router';
 })
 export class AnaliseNpsCase {
   protected readonly facts = [
-    { label: 'Meu papel', value: 'UX/UI e protótipo no Figma' },
-    { label: 'Período', value: 'Janeiro de 2024, em 5 dias' },
-    { label: 'Situação', value: 'Desafio de design, em protótipo' },
+    { label: $localize`Meu papel`, value: $localize`UX/UI e protótipo no Figma` },
+    { label: $localize`Período`, value: $localize`Janeiro de 2024, em 5 dias` },
+    { label: $localize`Situação`, value: $localize`Desafio de design, em protótipo` },
   ] as const;
 }

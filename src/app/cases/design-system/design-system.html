@@ -1,5 +1,6 @@
 <article class="pt-10 pb-20 sm:pt-16">
   <a
+    i18n
     routerLink="/"
     fragment="cases"
     class="text-sm text-zinc-600 underline-offset-4 hover:text-zinc-900 hover:underline dark:text-zinc-400 dark:hover:text-zinc-100"
@@ -8,10 +9,13 @@
   </a>
 
   <header class="mt-8">
-    <h1 class="text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
+    <h1 i18n class="text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
       Um design system do zero
     </h1>
-    <p class="mt-5 max-w-2xl text-lg leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+    <p
+      i18n
+      class="mt-5 max-w-2xl text-lg leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300"
+    >
       O Zapisp CXM não tinha padrão visual: cada tela resolvia o mesmo botão de um jeito. Criei o
       design system em código e atualizei o produto com ele.
     </p>
@@ -28,33 +32,35 @@
   </header>
 
   <section class="mt-14" aria-labelledby="antes-e-depois">
-    <h2 id="antes-e-depois" class="text-2xl font-semibold tracking-tight">Antes e depois</h2>
-    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+    <h2 i18n id="antes-e-depois" class="text-2xl font-semibold tracking-tight">Antes e depois</h2>
+    <p i18n class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
       Abas, paginação e botões mudavam de cor, formato e tamanho de uma tela para outra, mesmo
       fazendo a mesma coisa. Cada um passou a ter um componente só.
     </p>
     <div class="mt-6 grid gap-6 sm:grid-cols-2 sm:gap-4">
       <figure>
         <img
+          i18n-alt
           src="/cases/ds-antes.webp"
           width="1200"
           height="860"
           alt="Controles de telas antigas: duas abas, duas paginações e quatro botões, cada um com cor, formato e tamanho diferentes."
           class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
         />
-        <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        <figcaption i18n class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
           Antes: recortes de telas antigas do produto.
         </figcaption>
       </figure>
       <figure>
         <img
+          i18n-alt
           src="/cases/ds-depois.webp"
           width="1200"
           height="860"
           alt="Os mesmos controles no design system: uma aba, uma paginação e os botões primário, secundário e de ação destrutiva, com o mesmo formato."
           class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
         />
-        <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+        <figcaption i18n class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
           Depois: os componentes do design system.
         </figcaption>
       </figure>
@@ -62,7 +68,7 @@
   </section>
 
   <section class="mt-14" aria-labelledby="decisoes">
-    <h2 id="decisoes" class="text-2xl font-semibold tracking-tight">O que eu decidi</h2>
+    <h2 i18n id="decisoes" class="text-2xl font-semibold tracking-tight">O que eu decidi</h2>
     <ol class="mt-6 space-y-8" role="list">
       @for (item of decisions; track item.title) {
         <li class="border-l-2 border-zinc-300 pl-5 dark:border-zinc-700">
@@ -76,6 +82,7 @@
     <figure class="mt-10">
       <a href="/cases/ds-estados.webp" target="_blank" rel="noopener">
         <img
+          i18n-alt
           src="/cases/ds-estados.webp"
           width="1920"
           height="801"
@@ -84,21 +91,22 @@
           class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
         />
       </a>
-      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+      <figcaption i18n class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
         Os quatro estados do gráfico de colunas, com dados fictícios.
       </figcaption>
     </figure>
   </section>
 
   <section class="mt-14" aria-labelledby="como-ficou">
-    <h2 id="como-ficou" class="text-2xl font-semibold tracking-tight">Como ficou</h2>
-    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+    <h2 i18n id="como-ficou" class="text-2xl font-semibold tracking-tight">Como ficou</h2>
+    <p i18n class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
       Em dezembro de 2026, o Storybook reúne 59 entradas, entre componentes, gráficos e widgets, com
       384 exemplos de uso.
     </p>
     <figure class="mt-6">
       <a href="/cases/ds-storybook.webp" target="_blank" rel="noopener">
         <img
+          i18n-alt
           src="/cases/ds-storybook.webp"
           width="2160"
           height="1350"
@@ -107,11 +115,11 @@
           class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
         />
       </a>
-      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+      <figcaption i18n class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
         A documentação do Badge no Storybook.
       </figcaption>
     </figure>
-    <p class="mt-10 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+    <p i18n class="mt-10 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
       No produto, o padrão novo já está no menu, no cabeçalho das telas e na tela inicial, e as
       tabelas e dashboards antigas são a próxima etapa. O protótipo está um passo à frente: é nele
       que a nova versão da tela inicial está pronta.
@@ -119,6 +127,7 @@
     <figure class="mt-6">
       <a href="/cases/ds-inicio.webp" target="_blank" rel="noopener">
         <img
+          i18n-alt
           src="/cases/ds-inicio.webp"
           width="2400"
           height="1500"
@@ -127,23 +136,23 @@
           class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
         />
       </a>
-      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+      <figcaption i18n class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
         A nova tela inicial do Zapisp CXM. Protótipo em Angular, com dados fictícios.
       </figcaption>
     </figure>
   </section>
 
   <section class="mt-14" aria-labelledby="o-que-aprendi">
-    <h2 id="o-que-aprendi" class="text-2xl font-semibold tracking-tight">O que eu aprendi</h2>
+    <h2 i18n id="o-que-aprendi" class="text-2xl font-semibold tracking-tight">O que eu aprendi</h2>
     <div
       class="mt-3 max-w-2xl space-y-4 leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300"
     >
-      <p>
+      <p i18n>
         Ter o componente pronto não garante o padrão. O espaçamento das telas, por exemplo, ainda
         era repetido uma por uma, e mudar o valor pedia mexer em cerca de 12 telas. Virou um token,
         e hoje a mudança é em um lugar só.
       </p>
-      <p>
+      <p i18n>
         Também virou regra procurar o que já existe antes de criar. Um componente repetido traz de
         volta o problema que o design system veio resolver.
       </p>

@@ -8,7 +8,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <script>
+    // Roda antes de a página aparecer, para ela já nascer no idioma e no tema certos.
+    (function () {
+      var root = document.documentElement;
+      var saved = function (key) {
+        try {
+          return localStorage.getItem(key);
+        } catch (error) {
+          return null;
+        }
+      };
+
+      // Quem abre um link /en/ sempre vê em inglês. Os demais links seguem a escolha salva ou o navegador.
+      // Robôs de busca ficam de fora, para o Google guardar as duas versões.
+      var language = saved('idioma') || (/^pt/i.test(navigator.language) ? 'pt' : 'en');
+      var isEnglishPage = /^\/en(\/|$)/.test(location.pathname);
+      var isBot = /bot|crawl|spider/i.test(navigator.userAgent);
+      if (language === 'en' && !isEnglishPage && !isBot) {
+        root.hidden = true;
+        location.replace('/en' + location.pathname + location.search + location.hash);
+        return;
+      }
+
+      var systemTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      root.dataset.theme = saved('tema') || systemTheme;
+    })();
+  </script>
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
   <app-root></app-root>

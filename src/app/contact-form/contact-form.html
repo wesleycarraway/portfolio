@@ -1,0 +1,96 @@
+<form [attr.action]="endpoint" method="post" novalidate (submit)="submit($event)">
+  <input type="hidden" name="access_key" [attr.value]="accessKey" />
+  <input type="hidden" name="subject" value="Nova mensagem pelo portfolio" />
+  <input type="hidden" name="from_name" value="Portfolio" />
+  <div class="grid gap-5 sm:grid-cols-2">
+    <div>
+      <label i18n for="contact-name" class="text-sm font-medium">Nome</label>
+      <input
+        type="text"
+        autocomplete="name"
+        maxlength="100"
+        id="contact-name"
+        name="name"
+        required
+        [class]="fieldClass"
+        [attr.aria-invalid]="errors().name ? true : null"
+        [attr.aria-describedby]="errors().name ? 'contact-name-error' : null"
+        (input)="clearError('name')"
+      />
+      @if (errors().name; as error) {
+        <p id="contact-name-error" class="mt-2 text-sm text-red-700 dark:text-red-400">
+          {{ error }}
+        </p>
+      }
+    </div>
+    <div>
+      <label i18n for="contact-email" class="text-sm font-medium">E-mail</label>
+      <input
+        type="email"
+        autocomplete="email"
+        maxlength="200"
+        id="contact-email"
+        name="email"
+        required
+        [class]="fieldClass"
+        [attr.aria-invalid]="errors().email ? true : null"
+        [attr.aria-describedby]="errors().email ? 'contact-email-error' : null"
+        (input)="clearError('email')"
+      />
+      @if (errors().email; as error) {
+        <p id="contact-email-error" class="mt-2 text-sm text-red-700 dark:text-red-400">
+          {{ error }}
+        </p>
+      }
+    </div>
+    <div class="sm:col-span-2">
+      <label i18n for="contact-message" class="text-sm font-medium">Mensagem</label>
+      <textarea
+        rows="5"
+        maxlength="5000"
+        id="contact-message"
+        name="message"
+        required
+        [class]="fieldClass"
+        [attr.aria-invalid]="errors().message ? true : null"
+        [attr.aria-describedby]="errors().message ? 'contact-message-error' : null"
+        (input)="clearError('message')"
+      ></textarea>
+      @if (errors().message; as error) {
+        <p id="contact-message-error" class="mt-2 text-sm text-red-700 dark:text-red-400">
+          {{ error }}
+        </p>
+      }
+    </div>
+  </div>
+  <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3">
+    <button
+      type="submit"
+      [attr.aria-disabled]="status() === 'sending' ? true : null"
+      class="inline-flex cursor-pointer items-center rounded-full bg-zinc-900 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-zinc-700 aria-disabled:cursor-progress aria-disabled:opacity-70 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-300"
+    >
+      @if (status() === 'sending') {
+        <ng-container i18n>Enviando...</ng-container>
+      } @else {
+        <ng-container i18n>Enviar mensagem</ng-container>
+      }
+    </button>
+    <p role="status" class="text-sm">
+      @switch (status()) {
+        @case ('sent') {
+          <span i18n class="text-emerald-700 dark:text-emerald-400"
+            >Mensagem enviada. Vou responder no seu e-mail.</span
+          >
+        }
+        @case ('failed') {
+          <span i18n class="text-red-700 dark:text-red-400"
+            >Não consegui enviar sua mensagem. Tente de novo ou me chame no LinkedIn.</span
+          >
+        }
+      }
+    </p>
+  </div>
+  <p i18n class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
+    A mensagem chega ao meu e-mail pelo Web3Forms.
+  </p>
+</form>

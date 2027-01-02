@@ -23,6 +23,7 @@ describe('PlanoDeTrackingCase', () => {
   it('should say what changed after each insight', () => {
     const items = Array.from(compiled.querySelectorAll('section[aria-labelledby="insights"] li'));
     expect(items.length).toBe(4);
-    expect(items.every((item) => item.textContent?.includes('O que mudou:'))).toBe(true);
+    expect(items.every((item) => item.textContent?.includes('O que mudou'))).toBe(true);
+    expect(items.every((item) => item.querySelector('[role="img"][aria-label]'))).toBe(true);
   });
 });

@@ -9,41 +9,45 @@ import { ZapispBiCase } from './cases/zapisp-bi/zapisp-bi';
 import { Home } from './home/home';
 
 export const routes: Routes = [
-  { path: '', component: Home, title: 'Marcelo Wesley | Design Engineer e UX/UI Designer' },
+  {
+    path: '',
+    component: Home,
+    title: $localize`Marcelo Wesley | Design Engineer e UX/UI Designer`,
+  },
   {
     path: 'cases/dashboard-nps',
     component: NpsDashboardCase,
-    title: 'Dashboard de NPS em widgets | Marcelo Wesley',
+    title: $localize`Dashboard de NPS em widgets | Marcelo Wesley`,
   },
   {
     path: 'cases/landing-indicacao',
     component: LandingIndicacaoCase,
-    title: 'Landing page de indicação configurável | Marcelo Wesley',
+    title: $localize`Landing page de indicação configurável | Marcelo Wesley`,
   },
   {
     path: 'cases/plano-de-tracking',
     component: PlanoDeTrackingCase,
-    title: 'Um plano de tracking do zero | Marcelo Wesley',
+    title: $localize`Um plano de tracking do zero | Marcelo Wesley`,
   },
   {
     path: 'cases/zapisp-bi',
     component: ZapispBiCase,
-    title: 'Zapisp BI: satisfação e receita na mesma tela | Marcelo Wesley',
+    title: $localize`Zapisp BI: satisfação e receita na mesma tela | Marcelo Wesley`,
   },
   {
     path: 'cases/design-system',
     component: DesignSystemCase,
-    title: 'Um design system do zero | Marcelo Wesley',
+    title: $localize`Um design system do zero | Marcelo Wesley`,
   },
   {
     path: 'cases/arcade-plus',
     component: ArcadePlusCase,
-    title: 'Arcade+: um app para escolher jogos no fliperama | Marcelo Wesley',
+    title: $localize`Arcade+: um app para escolher jogos no fliperama | Marcelo Wesley`,
   },
   {
     path: 'cases/analise-nps',
     component: AnaliseNpsCase,
-    title: 'Análise e exportação de dados de NPS | Marcelo Wesley',
+    title: $localize`Análise e exportação de dados de NPS | Marcelo Wesley`,
   },
   { path: '**', redirectTo: '' },
 ];

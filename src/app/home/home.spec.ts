@@ -39,12 +39,27 @@ describe('Home', () => {
     ]);
   });
 
+  it('should show a thumbnail for every case', () => {
+    const articles = Array.from(compiled.querySelectorAll('#cases article'));
+    expect(articles.length).toBe(7);
+    for (const article of articles) {
+      const slug = article.querySelector('a')?.getAttribute('href')?.split('/').pop();
+      expect(article.querySelector('img')?.getAttribute('src')).toBe(`/miniaturas/${slug}.webp`);
+    }
+  });
+
   it('should show the drawings, each with a description', () => {
     const images = Array.from(compiled.querySelectorAll('#desenhos img'));
     expect(images.length).toBe(5);
     for (const image of images) {
       expect(image.getAttribute('alt')).toBeTruthy();
     }
+  });
+
+  it('should offer the resume as a download', () => {
+    const link = compiled.querySelector('#sobre a[download]');
+    expect(link?.getAttribute('href')).toBe('/curriculo-marcelo-wesley.pdf');
+    expect(link?.textContent).toContain('Baixar currículo');
   });
 
   it('should have the sections the header links to', () => {

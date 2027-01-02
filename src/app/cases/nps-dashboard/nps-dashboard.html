@@ -1,5 +1,6 @@
 <article class="pt-10 pb-20 sm:pt-16">
   <a
+    i18n
     routerLink="/"
     fragment="cases"
     class="text-sm text-zinc-600 underline-offset-4 hover:text-zinc-900 hover:underline dark:text-zinc-400 dark:hover:text-zinc-100"
@@ -8,10 +9,13 @@
   </a>
 
   <header class="mt-8">
-    <h1 class="text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
+    <h1 i18n class="text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
       Dashboard de NPS em widgets
     </h1>
-    <p class="mt-5 max-w-2xl text-lg leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+    <p
+      i18n
+      class="mt-5 max-w-2xl text-lg leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300"
+    >
       A dashboard mostrava a nota do provedor, mas não ajudava a entender se ela era boa nem o que
       fazer depois. Redesenhei a tela, testei e mudei o que não funcionou.
     </p>
@@ -28,8 +32,8 @@
   </header>
 
   <section class="mt-14" aria-labelledby="como-era">
-    <h2 id="como-era" class="text-2xl font-semibold tracking-tight">Como era</h2>
-    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+    <h2 i18n id="como-era" class="text-2xl font-semibold tracking-tight">Como era</h2>
+    <p i18n class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
       Um velocímetro quase todo vermelho e seis números do mesmo tamanho, sem indicar por onde
       começar. Mais abaixo, a "evolução do NPS" contava promotores, neutros e detratores, mas não
       mostrava a nota.
@@ -37,6 +41,7 @@
     <figure class="mt-6">
       <a href="/cases/nps-dashboard-antigo.webp" target="_blank" rel="noopener">
         <img
+          i18n-alt
           src="/cases/nps-dashboard-antigo.webp"
           width="1490"
           height="590"
@@ -44,15 +49,17 @@
           class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
         />
       </a>
-      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+      <figcaption i18n class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
         Tela antiga, com dados de demonstração.
       </figcaption>
     </figure>
   </section>
 
   <section class="mt-14" aria-labelledby="os-testes">
-    <h2 id="os-testes" class="text-2xl font-semibold tracking-tight">O que os testes mudaram</h2>
-    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+    <h2 i18n id="os-testes" class="text-2xl font-semibold tracking-tight">
+      O que os testes mudaram
+    </h2>
+    <p i18n class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
       Separei a tela em widgets e coloquei o teste dentro do protótipo: a pessoa abria um link e
       fazia oito tarefas sozinha. Primeiro testei com colegas da Zapisp, depois com provedores.
     </p>
@@ -64,13 +71,14 @@
             {{ item.found }}
           </p>
           <p class="mt-2 max-w-2xl leading-relaxed text-pretty">
-            <strong class="font-semibold">O que mudou:</strong> {{ item.changed }}
+            <strong i18n class="font-semibold">O que mudou:</strong> {{ item.changed }}
           </p>
         </li>
       }
     </ol>
     <figure class="mt-10">
       <img
+        i18n-alt
         src="/cases/nps-veredito.webp"
         width="900"
         height="663"
@@ -78,7 +86,7 @@
         alt="Card do NPS com a nota 42 em amarelo e, embaixo, o texto Abaixo da meta de 70."
         class="h-auto w-full max-w-lg rounded-xl border border-zinc-200 dark:border-zinc-800"
       />
-      <figcaption class="mt-2 max-w-lg text-sm text-zinc-600 dark:text-zinc-400">
+      <figcaption i18n class="mt-2 max-w-lg text-sm text-zinc-600 dark:text-zinc-400">
         O veredito em palavras. Com ele, quase todas as pessoas dos provedores leram a nota certo. A
         amostra é pequena, e o público e a pergunta mudaram entre as rodadas: é um bom sinal, não
         uma prova.
@@ -87,8 +95,8 @@
   </section>
 
   <section class="mt-14" aria-labelledby="como-ficou">
-    <h2 id="como-ficou" class="text-2xl font-semibold tracking-tight">Como ficou</h2>
-    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+    <h2 i18n id="como-ficou" class="text-2xl font-semibold tracking-tight">Como ficou</h2>
+    <p i18n class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
       O primeiro card é o que pede ação: os detratores que ainda esperam contato, com um botão que
       abre a lista deles. Os gráficos ficam agrupados por pergunta, como "Como está a nota" e "Onde
       agir", e a evolução agora mostra a nota.
@@ -96,6 +104,7 @@
     <figure class="mt-6">
       <a href="/cases/nps-dashboard-novo.webp" target="_blank" rel="noopener">
         <img
+          i18n-alt
           src="/cases/nps-dashboard-novo.webp"
           width="2160"
           height="1500"
@@ -104,17 +113,17 @@
           class="h-auto w-full rounded-xl border border-zinc-200 dark:border-zinc-800"
         />
       </a>
-      <figcaption class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+      <figcaption i18n class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
         Protótipo em Angular, com dados fictícios.
       </figcaption>
     </figure>
   </section>
 
   <section class="mt-14" aria-labelledby="faria-diferente">
-    <h2 id="faria-diferente" class="text-2xl font-semibold tracking-tight">
+    <h2 i18n id="faria-diferente" class="text-2xl font-semibold tracking-tight">
       O que eu faria diferente
     </h2>
-    <p class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+    <p i18n class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
       Quem testou recebe centenas de respostas por mês. O aviso de poucas respostas importa mais
       para o provedor pequeno, e nenhum deles participou. Eu começaria o recrutamento por eles.
     </p>

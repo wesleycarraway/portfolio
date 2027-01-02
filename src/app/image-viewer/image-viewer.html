@@ -1,10 +1,12 @@
 <dialog
+  i18n-aria-label
   #dialog
   aria-label="Imagem ampliada"
   class="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none overflow-hidden bg-zinc-950/90"
   (close)="image.set(null)"
 >
   <button
+    i18n-aria-label
     type="button"
     aria-label="Fechar imagem"
     class="absolute z-10 top-4 right-4 grid size-11 cursor-pointer place-items-center rounded-full bg-white text-zinc-900 transition-colors hover:bg-zinc-200 focus-visible:rounded-full! focus-visible:outline-white!"
