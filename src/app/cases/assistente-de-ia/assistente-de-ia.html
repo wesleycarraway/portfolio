@@ -1,0 +1,257 @@
+<article class="pt-10 pb-20 sm:pt-16">
+  <a
+    i18n
+    routerLink="/"
+    fragment="cases"
+    class="text-sm text-zinc-600 underline-offset-4 hover:text-zinc-900 hover:underline dark:text-zinc-400 dark:hover:text-zinc-100"
+  >
+    Voltar para os cases
+  </a>
+
+  <header class="mt-8">
+    <h1 i18n class="text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
+      Um assistente de IA para o trabalho de produto
+    </h1>
+    <p
+      i18n
+      class="mt-5 max-w-2xl text-lg leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300"
+    >
+      Sou o único designer do time de produto da Zapisp. Montei no Claude Code um assistente que
+      conhece o produto, consulta os dados de uso e lembra das decisões.
+    </p>
+    <dl
+      class="mt-8 grid gap-5 border-y border-zinc-200 py-6 text-sm sm:grid-cols-2 dark:border-zinc-800"
+    >
+      @for (fact of facts; track fact.label) {
+        <div>
+          <dt class="text-zinc-600 dark:text-zinc-400">{{ fact.label }}</dt>
+          <dd class="mt-1 font-medium">{{ fact.value }}</dd>
+        </div>
+      }
+    </dl>
+  </header>
+
+  <section class="mt-16" aria-labelledby="problema">
+    <h2 i18n id="problema" class="text-2xl font-semibold tracking-tight">O problema</h2>
+    <p i18n class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Além de desenhar as telas, faço pesquisa, analiso dados, documento e escrevo especificações
+      com o time. Uma IA comum ajudava pouco: cada conversa começava do zero, e o que ela não sabia,
+      completava com suposição.
+    </p>
+  </section>
+
+  <section class="mt-16" aria-labelledby="como-funciona">
+    <h2 i18n id="como-funciona" class="text-2xl font-semibold tracking-tight">Como funciona</h2>
+    <p i18n class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      É um repositório de arquivos de texto, com histórico no Git, que o Claude Code lê no começo de
+      cada conversa. Ele tem quatro partes.
+    </p>
+    <ul class="mt-6 grid gap-4 sm:grid-cols-2" role="list">
+      @for (part of parts; track part.id) {
+        <li class="flex flex-col overflow-hidden rounded-2xl bg-zinc-100 dark:bg-zinc-900">
+          <div aria-hidden="true" class="h-48 overflow-hidden">
+            @switch (part.id) {
+              @case ('contexto') {
+                <div class="flex h-full items-end justify-center px-7">
+                  <div class="relative h-36 w-full max-w-64">
+                    @for (file of contextFiles; track file.name) {
+                      <div
+                        class="absolute inset-x-0 h-40 rounded-t-xl bg-white px-4 py-3 font-mono text-sm shadow-sm ring-1 ring-zinc-950/10 dark:bg-zinc-800 dark:ring-white/10"
+                        [class]="file.position"
+                      >
+                        {{ file.name }}
+                      </div>
+                    }
+                  </div>
+                </div>
+              }
+              @case ('comandos') {
+                <div class="flex h-full flex-col justify-center gap-3 pl-7 font-mono">
+                  <div
+                    class="flex items-center gap-3 rounded-l-xl bg-indigo-700 px-5 py-4 text-2xl font-semibold text-white dark:bg-indigo-400 dark:text-zinc-950"
+                  >
+                    <span class="opacity-60">&gt;</span><span>/adocao</span
+                    ><span class="h-7 w-0.5 bg-current"></span>
+                  </div>
+                  <div class="flex gap-2 text-sm text-zinc-600 dark:text-zinc-300">
+                    @for (name of ['/sinal', '/nota', '/spec', '/daily']; track name) {
+                      <span
+                        class="rounded-md bg-white px-2.5 py-1 ring-1 ring-zinc-950/5 dark:bg-zinc-800 dark:ring-white/10"
+                        >{{ name }}</span
+                      >
+                    }
+                  </div>
+                </div>
+              }
+              @case ('memoria') {
+                <div class="h-full pt-7 pl-7">
+                  <div
+                    class="h-full rounded-tl-xl bg-white p-5 shadow-sm ring-1 ring-zinc-950/5 dark:bg-zinc-800 dark:ring-white/10"
+                  >
+                    <p class="font-mono text-xs text-zinc-600 dark:text-zinc-300">decisoes.md</p>
+                    @for (row of memoryRows; track row.date) {
+                      <div class="mt-4 flex items-center gap-3">
+                        <span
+                          class="rounded-md bg-fuchsia-700 px-2 py-0.5 font-mono text-xs text-white dark:bg-fuchsia-400 dark:text-zinc-950"
+                          >{{ row.date }}</span
+                        >
+                        <span
+                          class="h-2 rounded-full bg-zinc-200 dark:bg-zinc-600"
+                          [class]="row.width"
+                        ></span>
+                      </div>
+                    }
+                  </div>
+                </div>
+              }
+              @case ('dados') {
+                <div class="flex h-full items-center px-7 text-sm font-medium">
+                  <span
+                    i18n
+                    class="rounded-xl bg-white px-4 py-3 shadow-sm ring-1 ring-zinc-950/5 dark:bg-zinc-800 dark:ring-white/10"
+                    >Assistente</span
+                  >
+                  <span
+                    class="relative flex-1 border-t-2 border-dashed border-sky-700 dark:border-sky-400"
+                    ><span
+                      class="absolute bottom-2 left-1/2 -translate-x-1/2 font-mono text-xs text-sky-700 dark:text-sky-400"
+                      >MCP</span
+                    ></span
+                  >
+                  <span
+                    class="rounded-xl bg-sky-700 px-4 py-3 text-white dark:bg-sky-400 dark:text-zinc-950"
+                    >OpenPanel</span
+                  >
+                </div>
+              }
+            }
+          </div>
+          <div class="flex-1 p-7">
+            <h3 class="text-xl leading-snug font-medium tracking-tight text-balance">
+              {{ part.title }}
+            </h3>
+            <p class="mt-3 leading-relaxed text-pretty text-zinc-600 dark:text-zinc-400">
+              {{ part.description }}
+            </p>
+          </div>
+        </li>
+      }
+    </ul>
+  </section>
+
+  <section class="mt-16" aria-labelledby="comandos">
+    <h2 i18n id="comandos" class="text-2xl font-semibold tracking-tight">O que cada comando faz</h2>
+    <p i18n class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Os passos obrigam o assistente a desconfiar do próprio resultado. Escolha um para ver.
+    </p>
+    <div
+      class="mt-6 overflow-hidden rounded-2xl bg-zinc-900 text-zinc-100 dark:ring-1 dark:ring-zinc-800"
+    >
+      <fieldset class="flex flex-wrap gap-2 border-b border-zinc-700 p-4 sm:px-8 sm:py-5">
+        <legend i18n class="sr-only">Comando</legend>
+        @for (item of commands; track item.name) {
+          <label
+            class="cursor-pointer rounded-lg px-3 py-1.5 font-mono text-sm text-zinc-300 transition-colors hover:bg-zinc-800 has-checked:bg-indigo-400 has-checked:font-semibold has-checked:text-zinc-950 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-zinc-100"
+          >
+            <input
+              type="radio"
+              name="command"
+              class="sr-only"
+              [value]="item.name"
+              [checked]="item.name === selected()"
+              (change)="selected.set(item.name)"
+            />{{ item.name }}
+          </label>
+        }
+      </fieldset>
+      <div class="p-6 sm:min-h-96 sm:p-8" aria-live="polite">
+        <p class="font-mono text-lg leading-snug sm:text-2xl">
+          <span class="text-zinc-400">&gt; </span
+          ><span class="font-semibold text-indigo-300">{{ command().name }}</span>
+          {{ command().example }}
+        </p>
+        <p class="mt-5 text-lg font-medium text-pretty">{{ command().purpose }}</p>
+        <ol class="mt-5 space-y-3" role="list">
+          @for (step of command().steps; track step; let n = $index) {
+            <li class="flex items-baseline gap-3 leading-relaxed text-zinc-300">
+              <span class="font-mono text-sm text-indigo-300">{{ n + 1 }}</span><span
+                class="text-pretty"
+                >{{ step }}</span
+              >
+            </li>
+          }
+        </ol>
+      </div>
+    </div>
+    <p i18n class="mt-4 text-sm text-zinc-600 dark:text-zinc-400">
+      Os outros sete cuidam de descoberta, tracking, telas em Angular, entrevistas, conversa com o
+      CS, convites a provedores e da minha fala na reunião diária:
+    </p>
+    <ul class="mt-3 flex flex-wrap gap-2" role="list">
+      @for (name of otherCommands; track name) {
+        <li
+          class="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-sm text-zinc-700 dark:bg-zinc-900 dark:text-zinc-300"
+        >
+          {{ name }}
+        </li>
+      }
+    </ul>
+  </section>
+
+  <section class="mt-16" aria-labelledby="correcoes">
+    <h2 i18n id="correcoes" class="text-2xl font-semibold tracking-tight">
+      Cada correção vira regra
+    </h2>
+    <p i18n class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Ele erra. Quando eu corrijo, a regra vai para a memória com o motivo e vale para as próximas
+      conversas. Já são mais de 120. Três delas:
+    </p>
+    <ul class="mt-6 space-y-4" role="list">
+      @for (lesson of lessons; track lesson.rule) {
+        <li class="grid overflow-hidden rounded-2xl bg-zinc-100 sm:grid-cols-2 dark:bg-zinc-900">
+          <div class="p-6 sm:p-7">
+            <p i18n class="text-sm text-zinc-600 dark:text-zinc-400">O erro</p>
+            <p class="mt-2 leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+              {{ lesson.mistake }}
+            </p>
+          </div>
+          <div class="bg-indigo-700 p-6 text-white sm:p-7 dark:bg-indigo-400 dark:text-zinc-950">
+            <p i18n class="text-sm">A regra</p>
+            <p class="mt-2 text-lg leading-snug font-medium text-pretty">{{ lesson.rule }}</p>
+          </div>
+        </li>
+      }
+    </ul>
+  </section>
+
+  <section class="mt-16" aria-labelledby="hoje">
+    <h2 i18n id="hoje" class="text-2xl font-semibold tracking-tight">Como é hoje</h2>
+    <p i18n class="mt-3 max-w-2xl leading-relaxed text-pretty text-zinc-700 dark:text-zinc-300">
+      Um trabalho novo começa do que já se sabe. O
+      <a
+        routerLink="/cases/plano-de-tracking"
+        class="underline underline-offset-4 hover:text-zinc-900 dark:hover:text-zinc-100"
+        >plano de tracking</a
+      >
+      e as análises de adoção do
+      <a
+        routerLink="/cases/zapisp-bi"
+        class="underline underline-offset-4 hover:text-zinc-900 dark:hover:text-zinc-100"
+        >Zapisp BI</a
+      >
+      passaram por ele.
+    </p>
+    <div class="mt-6 grid gap-4 sm:grid-cols-2">
+      @for (side of division; track side.title) {
+        <div class="rounded-2xl bg-zinc-100 p-7 dark:bg-zinc-900">
+          <h3 class="text-xl font-medium tracking-tight">{{ side.title }}</h3>
+          <ul class="mt-6 divide-y divide-zinc-200 dark:divide-zinc-800" role="list">
+            @for (step of side.steps; track step) {
+              <li class="py-3 leading-relaxed">{{ step }}</li>
+            }
+          </ul>
+        </div>
+      }
+    </div>
+  </section>
+</article>

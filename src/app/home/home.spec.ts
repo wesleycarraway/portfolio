@@ -29,6 +29,7 @@ describe('Home', () => {
         'Projetos recentes',
         [
           '/cases/dashboard-nps',
+          '/cases/assistente-de-ia',
           '/cases/design-system',
           '/cases/plano-de-tracking',
           '/cases/zapisp-bi',
@@ -41,7 +42,7 @@ describe('Home', () => {
 
   it('should show a thumbnail for every case', () => {
     const articles = Array.from(compiled.querySelectorAll('#cases article'));
-    expect(articles.length).toBe(7);
+    expect(articles.length).toBe(8);
     for (const article of articles) {
       const slug = article.querySelector('a')?.getAttribute('href')?.split('/').pop();
       expect(article.querySelector('img')?.getAttribute('src')).toBe(`/miniaturas/${slug}.webp`);

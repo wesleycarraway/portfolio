@@ -3639,14 +3639,6 @@
           <context context-type="linenumber">87,88</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4040701349723400331" datatype="html">
-        <source> A mensagem chega ao meu e-mail pelo Web3Forms. </source>
-        <target>The message reaches my inbox through Web3Forms.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/contact-form/contact-form.html</context>
-          <context context-type="linenumber">94,96</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="3707980626467273087" datatype="html">
         <source>Escreva seu nome.</source>
         <target>Enter your name.</target>
@@ -3677,6 +3669,598 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
           <context context-type="linenumber">209,211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7223069311284667164" datatype="html">
+        <source>Um assistente de IA para o trabalho de produto | Marcelo Wesley</source>
+        <target>An AI assistant for product work | Marcelo Wesley</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.routes.ts</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7907630107627430403" datatype="html">
+        <source> Um assistente de IA para o trabalho de produto </source>
+        <target>An AI assistant for product work</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">13,14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3554168408152851246" datatype="html">
+        <source> Sou o único designer do time de produto da Zapisp. Montei no Claude Code um assistente que conhece o produto, consulta os dados de uso e lembra das decisões. </source>
+        <target>I'm the only designer on Zapisp's product team. I built an assistant in Claude Code that knows the product, checks the usage data and remembers past decisions.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">19,20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="391512054115790086" datatype="html">
+        <source>Como funciona</source>
+        <target>How it works</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">44,45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2898366041267849245" datatype="html">
+        <source> É um repositório de arquivos de texto, com histórico no Git, que o Claude Code lê no começo de cada conversa. Ele tem quatro partes. </source>
+        <target>It's a repository of text files, versioned in Git, that Claude Code reads at the start of every conversation. It has four parts.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">46,47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9210676372713556565" datatype="html">
+        <source>Assistente</source>
+        <target>Assistant</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">112,113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7322440870496461929" datatype="html">
+        <source>O que cada comando faz</source>
+        <target>What each command does</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">143,144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1564233236334637290" datatype="html">
+        <source> Os passos obrigam o assistente a desconfiar do próprio resultado. Escolha um para ver. </source>
+        <target>The steps force the assistant to question its own result. Pick one to see it.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">145,146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5261040012471382587" datatype="html">
+        <source>Comando</source>
+        <target>Command</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">151,152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="858920826564456476" datatype="html">
+        <source> Os outros sete cuidam de descoberta, tracking, telas em Angular, entrevistas, conversa com o CS, convites a provedores e da minha fala na reunião diária: </source>
+        <target>The other seven cover discovery, tracking, Angular screens, interviews, talks with the CS team, invitations to providers and my update for the daily meeting:</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">185,186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2073357355609743662" datatype="html">
+        <source> Cada correção vira regra </source>
+        <target>Every correction becomes a rule</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">201,202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8783319410702536905" datatype="html">
+        <source> Ele erra. Quando eu corrijo, a regra vai para a memória com o motivo e vale para as próximas conversas. Já são mais de 120. Três delas: </source>
+        <target>It makes mistakes. When I correct one, the rule goes into its memory with the reason and applies to every conversation after that. There are more than 120 so far. Three of them:</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">204,205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4945002007999084225" datatype="html">
+        <source>O erro</source>
+        <target>The mistake</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">211,212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7849557952461398602" datatype="html">
+        <source>A regra</source>
+        <target>The rule</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">217,218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1308149451603804124" datatype="html">
+        <source> Um trabalho novo começa do que já se sabe. O <x id="START_LINK" ctype="x-a" equiv-text="&lt;a
+        routerLink=&quot;/cases/plano-de-tracking&quot;
+        class=&quot;underline underline-offset-4 hover:text-zinc-900 dark:hover:text-zinc-100&quot;
+        &gt;"/>plano de tracking<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a
+      &gt;"/> e as análises de adoção do <x id="START_LINK_1" equiv-text="&lt;a
+        routerLink=&quot;/cases/zapisp-bi&quot;
+        class=&quot;underline underline-offset-4 hover:text-zinc-900 dark:hover:text-zinc-100&quot;
+        &gt;"/>Zapisp BI<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a
+      &gt;"/> passaram por ele. </source>
+        <target>New work starts from what is already known. The <x id="START_LINK" ctype="x-a" equiv-text="&lt;a
+        routerLink=&quot;/cases/plano-de-tracking&quot;
+        class=&quot;underline underline-offset-4 hover:text-zinc-900 dark:hover:text-zinc-100&quot;
+        &gt;"/>tracking plan<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a
+      &gt;"/> and the adoption analyses of <x id="START_LINK_1" equiv-text="&lt;a
+        routerLink=&quot;/cases/zapisp-bi&quot;
+        class=&quot;underline underline-offset-4 hover:text-zinc-900 dark:hover:text-zinc-100&quot;
+        &gt;"/>Zapisp BI<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a
+      &gt;"/> went through it.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">228,241</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7952281111712203822" datatype="html">
+        <source>Concepção, regras, comandos e uso</source>
+        <target>Concept, rules, commands and use</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3295142910586768973" datatype="html">
+        <source>Desde agosto de 2026</source>
+        <target>Since August 2026</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7858802372310480147" datatype="html">
+        <source>Em uso no dia a dia</source>
+        <target>In everyday use</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6642917118463670110" datatype="html">
+        <source>Ferramentas</source>
+        <target>Tools</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2527384582736575465" datatype="html">
+        <source>Claude Code, MCP, OpenPanel e Git</source>
+        <target>Claude Code, MCP, OpenPanel and Git</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8306719316863626139" datatype="html">
+        <source>Conhece o produto</source>
+        <target>It knows the product</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8042304159966881439" datatype="html">
+        <source>O que é a Zapisp, quem usa, o vocabulário dos provedores e como o time trabalha. Ele lê antes de responder.</source>
+        <target>What Zapisp is, who uses it, the vocabulary of internet providers and how the team works. It reads this before answering.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4340703942370903093" datatype="html">
+        <source>Tem um comando para cada tarefa que se repete</source>
+        <target>It has a command for every recurring task</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="968964050930352024" datatype="html">
+        <source>São 11. Cada um define os passos, o formato da entrega e o que não pode faltar.</source>
+        <target>There are 11. Each one sets the steps, the format of the result and what can't be left out.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7849216030306496902" datatype="html">
+        <source>Lembra do que já foi decidido</source>
+        <target>It remembers what was decided</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5151677777858551759" datatype="html">
+        <source>Decisões, descobertas e hipóteses derrubadas ficam registradas com o motivo e a data.</source>
+        <target>Decisions, findings and disproved hypotheses are recorded with the reason and the date.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7945917852298456651" datatype="html">
+        <source>Consulta o dado antes de afirmar</source>
+        <target>It checks the data before making a claim</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3926587713226236843" datatype="html">
+        <source>Ele acessa o OpenPanel por MCP e busca o uso real do produto. Se o dado não existe, é isso que ele responde.</source>
+        <target>It reaches OpenPanel through MCP and looks up how the product is really used. If the data doesn't exist, that's the answer it gives.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6027181413201818559" datatype="html">
+        <source>dashboard de NPS</source>
+        <target>NPS dashboard</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7948639978177587360" datatype="html">
+        <source>Descobre se uma tela está sendo usada.</source>
+        <target>Finds out whether a screen is being used.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2941892703143331146" datatype="html">
+        <source>Confere se os eventos têm dado. Sem dado, o problema é de medição, não de adoção.</source>
+        <target>Checks that the events have data. Without data, the problem is measurement, not adoption.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4759407940816873295" datatype="html">
+        <source>Levanta quantos provedores poderiam usar a tela.</source>
+        <target>Finds how many internet providers could use the screen.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2252989762626905656" datatype="html">
+        <source>Compara os últimos 30 dias com os 30 anteriores e aponta onde mais gente desiste.</source>
+        <target>Compares the last 30 days with the previous 30 and shows where most people drop off.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7908131111877626301" datatype="html">
+        <source>Termina com o que o dado não responde.</source>
+        <target>Ends with what the data doesn't answer.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4427814429169606483" datatype="html">
+        <source>detratores sem contato</source>
+        <target>detractors nobody contacted</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3493423844999488078" datatype="html">
+        <source>Transforma uma suspeita em algo que dá para investigar.</source>
+        <target>Turns a hunch into something that can be investigated.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5134048022386047500" datatype="html">
+        <source>Separa o que é fato, suposição e dúvida.</source>
+        <target>Separates fact, assumption and open question.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7140445677872827845" datatype="html">
+        <source>Procura nos dados de uso a resposta para cada suposição.</source>
+        <target>Looks in the usage data for an answer to each assumption.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7814077392523276188" datatype="html">
+        <source>Escreve as perguntas para o CS, sempre sobre casos concretos.</source>
+        <target>Writes the questions for the CS team, always about concrete cases.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2949640092226774054" datatype="html">
+        <source>Recomenda investigar mais, avançar ou parar.</source>
+        <target>Recommends digging further, moving on or stopping.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7699266168669780906" datatype="html">
+        <source>provedor não achou o relatório</source>
+        <target>provider couldn't find the report</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5743984564099534834" datatype="html">
+        <source>Guarda o que ouvi em uma reunião.</source>
+        <target>Saves what I heard in a meeting.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="753856683945688339" datatype="html">
+        <source>Separa o que aconteceu do que alguém concluiu.</source>
+        <target>Separates what happened from what someone concluded.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4344888736728326219" datatype="html">
+        <source>Se o mesmo sinal já foi registrado, soma mais um caso.</source>
+        <target>If the same signal is already on record, adds one more case to it.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1177944304988806133" datatype="html">
+        <source>Marca de onde veio: dado de uso, provedor, CS ou opinião interna.</source>
+        <target>Marks where it came from: usage data, a provider, the CS team or an internal opinion.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2547200024773745900" datatype="html">
+        <source>Diz se aquilo muda alguma decisão.</source>
+        <target>Says whether it changes any decision.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1175251762444041875" datatype="html">
+        <source>busca no menu</source>
+        <target>menu search</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1584600155277558471" datatype="html">
+        <source>Avisa no topo quando o problema ainda não foi validado.</source>
+        <target>Warns at the top when the problem hasn't been validated yet.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2080611681788037975" datatype="html">
+        <source>Lista o que entra e o que fica de fora.</source>
+        <target>Lists what's in and what's out.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6574317838176704504" datatype="html">
+        <source>Descreve os quatro estados da tela: carregando, vazio, erro e com dados.</source>
+        <target>Describes the four states of the screen: loading, empty, error and with data.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="906672868270074964" datatype="html">
+        <source>Inclui como a pessoa vai descobrir a função e o que vamos medir.</source>
+        <target>Includes how people will discover the feature and what we'll measure.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1758542799637884350" datatype="html">
+        <source>Escreveu que o provedor &quot;passa o dia&quot; em uma tela, com base em número de sessões.</source>
+        <target>It wrote that providers "spend all day" on a screen, based on a number of sessions.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8106989458291264961" datatype="html">
+        <source>A frase só pode dizer o que o número sustenta.</source>
+        <target>A sentence can only say what the number supports.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6289625098431990111" datatype="html">
+        <source>Disse que um teste não tinha respostas. Elas já tinham chegado.</source>
+        <target>It said a test had no responses. They had already come in.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6918110619215236619" datatype="html">
+        <source>A memória envelhece. Antes de citar um número, abrir a fonte e dizer a data.</source>
+        <target>Memory gets old. Before quoting a number, open the source and state the date.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7740899424554509374" datatype="html">
+        <source>Deduziu pelas cores da tela como o CS avalia uma nota.</source>
+        <target>It inferred from the colors on the screen how the CS team judges a score.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7348999659564661135" datatype="html">
+        <source>O que outra área faz só entra como fato se alguém de lá contou. Senão, é pergunta.</source>
+        <target>What another team does only counts as fact if someone there said so. Otherwise, it's a question.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4383230731605757177" datatype="html">
+        <source>Fica com ele</source>
+        <target>What it does</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3848181150479519766" datatype="html">
+        <source>Consultar os dados de uso</source>
+        <target>Look up the usage data</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3159283321779350414" datatype="html">
+        <source>Organizar o que ouvi nas reuniões</source>
+        <target>Organize what I heard in meetings</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6825399739033240487" datatype="html">
+        <source>Escrever a primeira versão</source>
+        <target>Write the first version</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="525080718977687779" datatype="html">
+        <source>Fica comigo</source>
+        <target>What I do</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8105007305974724497" datatype="html">
+        <source>Conversar com as pessoas</source>
+        <target>Talk to people</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4581165039099109451" datatype="html">
+        <source>Desenhar, programar e testar</source>
+        <target>Design, code and test</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2293519037158108609" datatype="html">
+        <source>Um assistente de IA para o trabalho de produto</source>
+        <target>An AI assistant for product work</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.ts</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2338142270033064022" datatype="html">
+        <source>IA</source>
+        <target>AI</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.ts</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6527525378433059175" datatype="html">
+        <source>Claude Code</source>
+        <target>Claude Code</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.ts</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3085565797382172777" datatype="html">
+        <source>Processo</source>
+        <target>Process</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.ts</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1175332162190599725" datatype="html">
+        <source> Além de desenhar as telas, faço pesquisa, analiso dados, documento e escrevo especificações com o time. Uma IA comum ajudava pouco: cada conversa começava do zero, e o que ela não sabia, completava com suposição. </source>
+        <target>Besides designing the screens, I do research, analyze data, document and write specs with the team. An off-the-shelf AI didn't help much: every conversation started from scratch, and it filled what it didn't know with guesses.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.html</context>
+          <context context-type="linenumber">37,39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4275317020075802977" datatype="html">
+        <source>Escreve a primeira versão da especificação, para eu completar com o time.</source>
+        <target>Writes the first version of the spec, for me to complete with the team.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="531276474052846652" datatype="html">
+        <source>Decidir com o time o que entra e o que sai</source>
+        <target>Decide with the team what's in and what's out</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/cases/assistente-de-ia/assistente-de-ia.ts</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5588540327855400202" datatype="html">
+        <source>Montei no Claude Code um assistente que conhece o produto, consulta os dados de uso e aprende com cada correção. Ele me ajuda da pesquisa à especificação.</source>
+        <target>I built an assistant in Claude Code that knows the product, checks the usage data and learns from every correction. It helps me from research to specs.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.ts</context>
+          <context context-type="linenumber">58</context>
         </context-group>
       </trans-unit>
     </body>

@@ -54,6 +54,13 @@ export class Home {
           thumbnail: '/miniaturas/dashboard-nps.webp',
         },
         {
+          title: $localize`Um assistente de IA para o trabalho de produto`,
+          summary: $localize`Montei no Claude Code um assistente que conhece o produto, consulta os dados de uso e aprende com cada correção. Ele me ajuda da pesquisa à especificação.`,
+          tags: [$localize`IA`, $localize`Claude Code`, $localize`Processo`],
+          link: '/cases/assistente-de-ia',
+          thumbnail: '/miniaturas/assistente-de-ia.webp',
+        },
+        {
           title: $localize`Um design system do zero`,
           summary: $localize`Cada tela do produto tinha o seu botão, a sua aba e a sua tabela. Criei os componentes em código, documentei no Storybook e atualizei o produto com eles.`,
           tags: [$localize`Design system`, $localize`Angular`, $localize`Storybook`],

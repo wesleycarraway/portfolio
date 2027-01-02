@@ -3,6 +3,7 @@ import { LandingIndicacaoCase } from './cases/landing-indicacao/landing-indicaca
 import { PlanoDeTrackingCase } from './cases/plano-de-tracking/plano-de-tracking';
 import { AnaliseNpsCase } from './cases/analise-nps/analise-nps';
 import { ArcadePlusCase } from './cases/arcade-plus/arcade-plus';
+import { AssistenteDeIaCase } from './cases/assistente-de-ia/assistente-de-ia';
 import { DesignSystemCase } from './cases/design-system/design-system';
 import { NpsDashboardCase } from './cases/nps-dashboard/nps-dashboard';
 import { ZapispBiCase } from './cases/zapisp-bi/zapisp-bi';
@@ -38,6 +39,11 @@ export const routes: Routes = [
     path: 'cases/design-system',
     component: DesignSystemCase,
     title: $localize`Um design system do zero | Marcelo Wesley`,
+  },
+  {
+    path: 'cases/assistente-de-ia',
+    component: AssistenteDeIaCase,
+    title: $localize`Um assistente de IA para o trabalho de produto | Marcelo Wesley`,
   },
   {
     path: 'cases/arcade-plus',
