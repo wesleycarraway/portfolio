@@ -9,7 +9,7 @@ import { LanguageSwitch } from './language-switch/language-switch';
 import { ThemeToggle } from './theme-toggle/theme-toggle';
 
 /** Endereço público, usado nos links que dizem ao Google que as duas versões são a mesma página. */
-const SITE_URL = 'https://portfolio-vert-xi-20.vercel.app';
+const SITE_URL = 'https://marcelowesley.com.br';
 
 @Component({
   selector: 'app-root',
